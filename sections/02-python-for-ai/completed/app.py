@@ -1,4 +1,4 @@
-"""Lecture 2.4: the help desk as a live app. FastAPI is the backend, web/index.html is the page.
+"""Lecture 2.5: the help desk as a live app. FastAPI is the backend, web/index.html is the page.
 
 Press Run, or type:  python app.py
 Then open http://127.0.0.1:8000 (it opens by itself). Stop the app with Ctrl + C.
