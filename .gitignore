@@ -8,3 +8,4 @@ __pycache__/
 practice-files/
 expenses.json
 *.db
+*.joblib

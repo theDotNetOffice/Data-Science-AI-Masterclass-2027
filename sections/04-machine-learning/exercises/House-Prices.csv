@@ -1,0 +1,1207 @@
+house_id,area,type,size_m2,rooms,year_built,distance_km,garden_m2,condition,price
+201,Hillview,terraced,189,7,1948,17.4,270,5,255500
+585,Old Town,flat,93,4,1984,5.9,0,2,160000
+808,Riverside,terraced,103,2,1919,3.5,139,2,270500
+896,Old Town,flat,128,6,1978,2.4,0,3,335500
+337,Hillview,flat,68,2,2012,2.1,0,4,207000
+315,Hillview,detached,120,6,2013,9.2,40,5,343500
+312,Old Town,terraced,64,2,1943,9.1,206,2,125500
+199,Old Town,flat,164,6,1966,2.7,0,3,396000
+1030,Station Road,flat,91,3,2014,9.5,0,4,139500
+190,Hillview,flat,129,5,1968,6.6,0,4,224500
+191,Riverside,flat,199,9,1985,6.0,0,4,534500
+50,Old Town,detached,122,4,2019,4.2,0,3,411000
+647,Hillview,semi-detached,99,4,2016,8.3,491,4,242500
+336,Riverside,flat,151,5,1929,7.2,0,3,372500
+484,Station Road,detached,42,2,1957,18.1,155,3,60500
+1067,Riverside,flat,86,3,1974,4.3,0,2,185000
+415,Old Town,terraced,133,5,1987,5.9,495,5,301000
+268,Hillview,semi-detached,199,6,1960,5.9,128,3,363500
+256,Old Town,semi-detached,184,7,1966,1.4,15,3,522000
+120,Old Town,flat,80,2,1995,4.5,0,4,185500
+284,Hillview,detached,79,3,1960,6.7,79,4,140500
+859,Station Road,semi-detached,113,3,1991,2.0,572,4,292000
+1049,Old Town,terraced,56,1,2008,1.2,647,3,234000
+82,Station Road,flat,154,5,1918,7.1,0,4,226000
+600,Hillview,semi-detached,54,2,2001,6.9,135,4,102000
+542,Old Town,flat,163,5,1985,16.9,0,2,212500
+962,Hillview,semi-detached,148,5,1907,6.9,371,3,231500
+322,Old Town,flat,89,3,1953,11.9,0,4,157500
+232,Hillview,terraced,80,4,1959,10.3,1154,2,119500
+305,Riverside,semi-detached,119,4,1969,1.3,226,3,413000
+660,Riverside,terraced,144,7,2004,2.8,51,3,439500
+998,Riverside,flat,101,4,1999,7.6,0,4,261500
+237,Riverside,terraced,158,5,1991,13.5,0,3,253500
+481,Station Road,semi-detached,89,3,1953,6.0,249,4,123000
+513,Hillview,detached,103,4,2017,7.1,348,3,239500
+991,Hillview,semi-detached,43,1,1970,9.2,67,3,86500
+346,Hillview,terraced,85,4,2015,24.2,69,3,115500
+134,Station Road,flat,137,6,1937,5.4,0,4,227500
+679,Riverside,flat,142,6,2000,2.9,0,3,429500
+1152,Hillview,terraced,117,4,1922,6.6,384,3,229500
+823,Old Town,semi-detached,101,3,1939,2.6,117,3,325000
+1161,Hillview,terraced,84,3,2005,1.4,111,3,163500
+947,Old Town,terraced,95,4,1975,3.1,174,2,179000
+673,Hillview,detached,145,4,2014,9.2,256,4,324500
+482,Hillview,detached,114,4,1976,4.6,146,3,283500
+1122,Riverside,detached,120,6,2009,10.5,239,3,334500
+1058,Hillview,terraced,70,1,1986,13.0,78,4,88000
+939,Hillview,flat,80,2,1954,6.4,0,3,124000
+770,Old Town,terraced,112,4,1954,2.6,0,3,307500
+1166,Station Road,terraced,96,2,1976,20.5,112,2,77500
+1123,Station Road,flat,92,3,1956,3.8,0,3,135500
+474,Riverside,semi-detached,93,3,1984,0.4,0,2,270000
+66,Hillview,detached,116,5,1964,3.7,91,3,281500
+473,Old Town,terraced,151,6,2013,3.1,516,4,451500
+831,Riverside,terraced,125,5,1987,2.4,396,3,426500
+1142,Station Road,semi-detached,64,1,1967,13.6,71,2,61000
+847,Old Town,detached,119,5,1959,3.4,111,5,471500
+538,Riverside,terraced,68,2,1945,17.6,446,3,151500
+1182,Hillview,flat,182,6,1979,4.1,0,3,369000
+383,Old Town,terraced,86,3,1973,4.0,166,4,207500
+633,Riverside,semi-detached,111,4,1916,6.2,316,4,325500
+492,Station Road,flat,121,4,1943,7.0,0,3,199000
+202,Riverside,semi-detached,113,4,1993,13.1,18,2,193500
+1087,Riverside,detached,134,5,1920,24.3,113,3,201000
+1098,Riverside,detached,127,3,1974,2.1,66,3,467500
+531,Riverside,flat,83,3,1952,6.2,0,4,216000
+351,Hillview,semi-detached,123,5,1939,21.2,206,3,161500
+263,Hillview,flat,151,4,1966,15.9,0,3,167500
+972,Hillview,flat,77,6,1994,7.3,0,4,135000
+143,Old Town,terraced,123,4,1930,14.0,,3,173000
+330,Old Town,semi-detached,91,2,1987,2.3,213,3,289000
+510,Hillview,flat,96,4,1920,2.2,0,2,190000
+828,Riverside,semi-detached,133,6,1983,7.2,181,2,286000
+893,Riverside,semi-detached,134,6,1958,6.7,644,3,317500
+109,Old Town,terraced,90,3,1948,7.1,402,3,176500
+402,Riverside,semi-detached,87,2,1972,6.6,158,1,150500
+815,Station Road,semi-detached,135,6,1978,7.2,233,3,201500
+89,Old Town,flat,78,4,1977,6.0,0,4,181000
+560,Station Road,detached,106,4,1985,1.9,507,3,240000
+579,Station Road,flat,87,4,1985,15.5,0,5,116500
+28,Old Town,semi-detached,85,4,1931,13.2,91,3,178000
+651,Station Road,detached,91,2,1918,5.7,185,5,237000
+149,Riverside,flat,92,4,1985,5.9,0,3,215000
+948,Hillview,terraced,106,3,2005,8.4,450,4,158000
+483,Old Town,flat,114,6,1931,6.1,0,4,257000
+539,Hillview,semi-detached,97,3,1947,3.7,33,4,198500
+281,Hillview,semi-detached,84,3,1974,4.7,1020,4,219500
+990,Old Town,flat,92,4,1979,9.6,0,3,189500
+871,Hillview,terraced,189,6,1980,17.6,0,3,274000
+488,Old Town,detached,89,3,1964,5.8,400,1,159000
+846,Hillview,semi-detached,90,2,2001,3.7,483,4,239000
+613,Station Road,detached,79,4,1938,4.0,79,4,174000
+1160,Station Road,detached,101,4,1925,3.4,314,3,210500
+91,Riverside,semi-detached,168,7,1944,11.7,121,2,306500
+777,Station Road,semi-detached,105,3,1964,4.6,437,4,190000
+160,Riverside,semi-detached,179,5,1986,9.5,430,5,492500
+299,Hillview,terraced,167,5,1994,4.5,0,5,395500
+997,Riverside,terraced,106,4,1987,6.9,195,1,214500
+311,Old Town,semi-detached,227,10,1982,5.3,0,5,648500
+1019,Hillview,terraced,90,4,1960,7.5,338,1,104000
+839,Riverside,semi-detached,103,4,2014,5.4,366,3,356500
+981,Old Town,semi-detached,75,3,1989,9.3,,5,187000
+578,Hillview,flat,106,2,1955,19.0,0,4,135000
+81,Riverside,semi-detached,116,5,2010,12.3,,3,259000
+656,Station Road,terraced,91,3,2021,6.3,388,4,187500
+881,Hillview,semi-detached,152,5,1983,5.1,738,3,320000
+852,Riverside,flat,92,4,1964,10.5,0,5,211500
+187,Riverside,detached,163,7,1944,9.4,88,4,420000
+576,Hillview,semi-detached,76,1,1971,3.9,172,3,186000
+229,Riverside,semi-detached,55,2,1992,3.8,82,4,193500
+687,Hillview,flat,183,8,2000,1.5,0,3,392000
+136,Old Town,semi-detached,55,1,1990,14.3,494,4,111500
+460,Station Road,flat,109,5,2002,18.3,,5,147000
+969,Riverside,semi-detached,132,5,2008,1.6,115,4,560500
+310,Riverside,semi-detached,76,3,1992,1.4,395,4,299500
+409,Hillview,terraced,79,4,1945,1.4,240,3,176000
+259,Hillview,terraced,132,5,1939,4.6,198,3,225500
+196,Station Road,detached,164,8,1994,2.7,54,2,271000
+249,Hillview,terraced,135,5,2012,11.9,112,3,196500
+603,Riverside,flat,113,6,1991,4.4,0,4,322500
+7,Hillview,terraced,99,4,1986,6.7,546,4,176500
+1110,Old Town,flat,105,4,1993,4.8,0,3,242500
+127,Old Town,flat,150,8,2007,3.2,0,2,356000
+712,Hillview,detached,105,3,2008,10.7,183,4,229500
+275,Hillview,detached,85,4,1987,3.4,373,4,286000
+1191,Old Town,semi-detached,91,3,2001,4.9,34,4,250500
+1186,Hillview,flat,111,4,2016,4.9,0,4,279500
+48,Old Town,flat,74,2,2020,16.8,0,4,117000
+1052,Riverside,detached,153,5,1984,0.4,0,3,522500
+693,Old Town,terraced,89,3,1970,3.8,189,4,227000
+95,Hillview,semi-detached,89,3,2022,5.3,237,4,203500
+522,Riverside,terraced,123,5,2019,4.6,235,4,341000
+1150,Hillview,flat,63,2,2000,16.7,0,3,98000
+1148,Hillview,terraced,117,4,1987,22.6,165,2,119500
+1009,Hillview,flat,103,3,1973,1.8,0,3,244500
+970,Old Town,terraced,109,3,2008,13.0,254,5,242000
+642,Hillview,detached,88,2,1956,5.6,1205,4,236000
+710,Riverside,semi-detached,107,4,1998,5.6,596,2,315000
+1153,Old Town,detached,160,7,1990,2.6,333,4,519500
+121,Hillview,flat,101,3,1915,7.8,0,4,175500
+708,Hillview,terraced,56,2,1949,0.9,90,4,172500
+341,Old Town,flat,123,5,1999,13.0,0,5,252500
+20,Hillview,flat,210,7,1967,12.2,0,2,269500
+88,Station Road,terraced,139,4,1956,16.1,41,2,145500
+825,Old Town,detached,76,3,2004,18.4,420,3,125000
+203,Hillview,terraced,105,4,1969,15.8,246,4,121500
+495,Hillview,terraced,105,3,1986,1.8,155,3,225000
+1132,Riverside,flat,118,5,1958,8.7,0,3,243500
+829,Station Road,terraced,89,4,2020,6.0,289,3,149500
+480,Riverside,flat,128,5,1983,9.8,0,5,309000
+102,Hillview,flat,215,8,1953,13.7,0,3,307500
+743,Station Road,terraced,88,2,2005,7.8,78,1,87000
+212,Hillview,terraced,115,5,1991,16.5,530,2,174500
+420,Station Road,terraced,61,2,2001,3.3,110,2,92000
+791,Riverside,semi-detached,106,5,1946,8.5,36,4,216500
+936,Riverside,semi-detached,120,3,1978,14.3,211,3,290500
+684,Riverside,terraced,79,4,2009,8.7,157,2,191000
+549,Hillview,flat,96,4,1995,5.1,0,4,185000
+648,Station Road,terraced,86,3,1964,3.1,272,4,143500
+217,Hillview,terraced,99,3,1937,21.4,,3,118000
+1133,Old Town,semi-detached,140,5,1998,6.8,156,4,399500
+843,Station Road,terraced,58,2,1988,17.1,241,3,71000
+899,Hillview,flat,157,5,1990,3.0,0,3,352000
+784,Old Town,flat,137,3,2001,8.5,0,4,322500
+42,Riverside,semi-detached,116,3,2009,14.5,793,4,356000
+260,Hillview,detached,84,3,1946,10.7,7,5,161000
+1130,Station Road,terraced,155,6,1998,22.8,819,3,164000
+1021,Station Road,detached,137,6,1964,9.9,532,3,235000
+701,Old Town,flat,38,1,1962,6.1,0,4,79500
+155,Old Town,terraced,143,5,1936,12.4,322,3,301000
+813,Station Road,flat,50,2,1918,3.9,0,4,76000
+900,Hillview,terraced,102,6,1964,9.0,227,4,183500
+112,Hillview,flat,103,3,1924,5.4,0,4,195000
+914,Riverside,terraced,84,4,1991,2.1,154,5,317000
+289,Hillview,detached,75,2,1995,6.6,773,4,211500
+302,Old Town,semi-detached,175,7,2010,16.6,576,2,289500
+205,Station Road,terraced,105,6,2011,3.6,230,1,129500
+913,Riverside,terraced,128,3,1953,13.5,287,2,199500
+992,Hillview,terraced,110,4,1933,6.1,276,3,194000
+817,Riverside,semi-detached,92,2,1933,1.8,546,2,274500
+944,Hillview,semi-detached,99,3,1960,14.9,91,3,142500
+624,Station Road,semi-detached,135,4,1946,5.9,113,2,171000
+580,Station Road,detached,116,4,2009,6.9,0,3,216500
+1018,Hillview,terraced,120,4,1980,14.9,273,4,189000
+907,Riverside,terraced,125,5,1967,2.6,225,5,379000
+1027,Old Town,flat,131,5,1977,2.6,0,4,368500
+79,Station Road,terraced,138,5,1962,3.9,272,2,173000
+766,Old Town,semi-detached,234,7,1996,12.4,157,4,443500
+877,Station Road,terraced,151,3,1988,10.2,150,4,242000
+562,Station Road,terraced,121,4,1962,4.5,156,5,208500
+61,Riverside,detached,72,2,1939,15.0,38,3,195000
+324,Station Road,terraced,129,6,1948,4.6,394,2,185000
+387,Hillview,terraced,70,2,1978,0.3,630,5,267500
+1070,Riverside,semi-detached,82,3,1959,3.8,301,5,282000
+496,Hillview,terraced,134,5,1983,19.5,0,3,181500
+875,Riverside,semi-detached,67,3,2013,6.4,225,4,218500
+1023,Hillview,terraced,100,4,1931,14.5,103,3,125000
+694,Station Road,semi-detached,141,7,2014,6.8,617,3,268500
+951,Old Town,semi-detached,120,5,1982,8.0,387,2,281000
+989,Hillview,flat,105,4,1987,4.1,0,1,136000
+1146,Hillview,flat,150,5,1998,10.0,0,4,229000
+809,Station Road,terraced,142,6,1989,4.6,153,4,285500
+63,Riverside,flat,151,5,1990,10.5,0,4,387500
+1010,Old Town,detached,173,8,2000,2.5,66,4,671500
+968,Riverside,terraced,122,3,1984,6.4,151,4,327500
+1092,Old Town,flat,64,2,1968,8.8,0,3,103000
+100,Riverside,terraced,130,6,1979,6.0,392,4,340500
+536,Old Town,flat,68,3,2005,6.7,0,3,128000
+1102,Station Road,terraced,105,3,1990,6.5,201,5,173000
+77,Station Road,terraced,920,4,1995,10.5,137,3,113000
+758,Hillview,terraced,71,3,1990,34.4,205,1,60000
+1169,Riverside,terraced,96,5,1929,18.0,42,3,148000
+903,Hillview,detached,128,6,1958,18.9,269,4,195000
+528,Old Town,flat,94,4,1997,18.3,,3,164000
+245,Hillview,terraced,138,7,2006,3.9,113,3,321500
+206,Hillview,terraced,81,4,1954,6.1,318,5,154000
+816,Old Town,semi-detached,57,2,1933,3.1,311,3,175000
+927,Station Road,terraced,82,4,1971,4.7,88,4,142000
+988,Hillview,terraced,102,5,1956,3.8,201,4,237000
+371,Hillview,semi-detached,79,3,2002,4.2,163,4,197500
+221,Hillview,flat,138,6,1943,11.2,0,2,158500
+674,Hillview,terraced,108,4,1984,11.6,246,3,181000
+35,Station Road,detached,117,4,2005,3.4,0,2,243000
+86,Station Road,flat,116,4,2008,9.0,0,3,171000
+157,Hillview,detached,65,4,1981,4.2,129,3,165500
+76,Riverside,detached,149,5,1967,9.1,510,2,359000
+36,Old Town,flat,166,5,1993,18.0,0,4,246000
+836,Old Town,flat,98,4,1945,1.7,0,3,290500
+348,Old Town,terraced,80,3,1994,6.6,651,3,203000
+59,Station Road,flat,212,9,1994,7.3,0,5,378000
+582,Station Road,flat,110,4,1989,1.4,0,3,174500
+1017,Old Town,terraced,132,5,1973,14.0,130,5,252000
+240,Old Town,flat,164,7,1950,4.3,0,2,320000
+195,Old Town,terraced,106,4,2003,6.0,83,4,255000
+1180,Old Town,terraced,120,4,1970,15.7,240,2,167500
+617,Station Road,detached,67,1,1972,3.6,387,4,157500
+373,Hillview,semi-detached,109,3,1989,8.7,284,3,211500
+537,Hillview,semi-detached,107,5,1949,3.6,0,3,216000
+768,Hillview,detached,97,2,2001,2.6,0,2,231500
+1103,Station Road,detached,123,3,1995,6.7,130,4,225000
+637,Hillview,flat,144,6,1970,4.5,0,4,295000
+894,Old Town,terraced,137,5,1995,1.4,0,4,391500
+827,Station Road,flat,211,8,2001,13.2,0,3,230000
+521,Old Town,semi-detached,164,6,1966,18.6,371,4,262000
+405,Hillview,semi-detached,880,5,1964,7.0,59,4,204500
+1129,Old Town,detached,73,4,2011,6.3,0,3,195000
+182,Station Road,terraced,138,5,1993,9.8,,4,201500
+9,Riverside,terraced,76,3,2004,4.9,183,3,171000
+321,Station Road,semi-detached,141,5,1965,3.7,,3,244500
+349,Old Town,terraced,171,7,1927,6.8,183,5,411500
+530,Old Town,terraced,115,3,1942,11.4,28,4,207500
+429,Old Town,terraced,43,1,2014,0.6,0,4,149500
+840,Riverside,semi-detached,68,3,1977,10.0,584,2,134500
+882,Riverside,detached,144,6,1933,4.4,383,4,527500
+577,Hillview,semi-detached,79,4,1954,4.9,303,2,131500
+547,Station Road,detached,72,2,2019,7.1,103,4,152000
+597,Old Town,semi-detached,81,2,2017,12.6,213,3,188500
+532,Station Road,terraced,141,5,1970,2.1,376,2,237000
+735,Station Road,detached,139,6,1974,3.3,428,3,299500
+889,Old Town,flat,118,4,1948,5.3,0,5,287000
+423,Riverside,semi-detached,86,4,1954,17.3,267,3,135000
+135,Old Town,terraced,53,1,1948,11.5,,4,88500
+973,Riverside,flat,131,4,1972,10.0,0,2,220000
+721,Old Town,flat,67,3,1972,8.4,0,2,105500
+865,Station Road,terraced,120,4,1931,6.8,40,4,170000
+11,Hillview,flat,92,4,1978,13.9,0,4,160500
+427,Old Town,detached,75,3,1948,4.3,0,3,191000
+350,Riverside,detached,93,2,1982,15.3,160,4,254500
+608,Old Town,detached,158,7,1911,4.2,630,5,555500
+928,Station Road,semi-detached,146,5,1975,7.3,449,4,208000
+391,Riverside,semi-detached,96,4,2012,10.8,153,4,244500
+396,Riverside,detached,111,5,2021,25.3,442,3,258000
+105,Old Town,semi-detached,212,9,1996,2.2,514,1,403000
+845,Station Road,semi-detached,110,3,1986,6.6,100,4,199500
+863,Old Town,semi-detached,93,3,1957,8.5,161,3,181000
+958,Riverside,terraced,105,5,1930,19.9,0,2,192000
+837,Old Town,flat,115,4,1986,1.8,0,3,312500
+436,Riverside,detached,87,2,2003,13.7,0,3,227000
+1155,Station Road,flat,157,5,1965,2.6,0,3,283500
+1039,Old Town,terraced,75,3,1983,8.3,0,4,120000
+419,Hillview,terraced,76,3,1971,4.1,76,4,146000
+700,Station Road,terraced,93,4,1943,9.6,276,3,120000
+140,Riverside,flat,181,5,2012,3.5,0,4,648000
+775,Station Road,terraced,92,5,1986,7.7,217,3,138000
+166,Hillview,detached,36,2,1979,4.9,,3,93500
+227,Station Road,semi-detached,125,5,1944,10.6,245,2,153000
+888,Station Road,terraced,108,4,2011,7.2,53,4,217000
+181,Riverside,semi-detached,99,3,1970,5.6,67,2,245000
+192,Station Road,semi-detached,97,4,1963,0.3,758,5,332500
+307,Station Road,terraced,150,6,1989,2.2,325,2,224500
+842,Old Town,detached,104,4,1983,6.5,37,3,268000
+464,Hillview,detached,114,4,1958,5.1,84,4,255000
+932,Station Road,semi-detached,83,3,1953,9.0,651,2,115500
+891,Old Town,flat,139,5,1928,4.8,0,2,252500
+772,Hillview,terraced,110,4,2009,6.2,275,4,275500
+672,Old Town,detached,168,6,2010,9.3,257,3,525500
+954,Hillview,flat,134,6,2013,2.8,0,4,363000
+1044,Old Town,semi-detached,59,2,1942,4.9,445,3,179500
+243,Station Road,flat,107,4,1981,7.1,0,3,152000
+18,Old Town,flat,219,8,1985,15.0,0,3,351500
+937,Hillview,detached,50,2,1945,3.7,62,4,154000
+326,Riverside,flat,53,2,1970,7.6,0,4,117000
+695,Station Road,flat,137,6,1967,14.9,0,3,132500
+685,Old Town,terraced,123,4,2013,9.0,253,5,332500
+208,Old Town,terraced,55,2,1992,14.4,0,3,93000
+942,Station Road,terraced,71,2,1934,7.3,106,5,134000
+776,Hillview,semi-detached,85,4,1960,2.6,86,3,191000
+773,Old Town,flat,117,3,1974,15.6,0,3,176500
+805,Hillview,terraced,173,7,1955,1.1,,3,316500
+590,Old Town,terraced,219,10,1996,6.9,434,2,330500
+594,Riverside,detached,128,3,1964,3.4,706,2,356000
+698,Hillview,terraced,95,6,2005,4.9,208,3,153500
+431,Hillview,flat,180,5,1961,4.8,0,1,203000
+176,Hillview,terraced,179,7,2007,7.9,196,4,335500
+1200,Riverside,semi-detached,163,5,1998,10.4,,4,383500
+755,Station Road,flat,112,4,2003,20.2,0,4,130500
+529,Station Road,terraced,116,5,1934,18.3,159,4,131500
+1045,Riverside,flat,192,7,1973,6.3,0,2,357500
+714,Old Town,terraced,130,5,1952,17.6,238,5,238500
+681,Riverside,detached,116,4,1951,6.3,,4,331500
+798,Old Town,flat,102,5,1972,3.5,0,3,234500
+767,Old Town,terraced,105,4,1939,11.6,0,5,209500
+1076,Old Town,terraced,211,8,1970,16.1,295,3,297500
+479,Riverside,terraced,60,2,2020,2.0,639,2,199500
+376,Hillview,flat,155,7,1996,22.5,0,4,187000
+1177,Station Road,semi-detached,118,5,2019,8.6,,3,201500
+60,Hillview,terraced,154,6,1995,6.3,166,2,287000
+14,Riverside,detached,104,5,2022,19.9,,4,266000
+614,Hillview,detached,188,7,1959,2.6,474,2,423500
+568,Riverside,flat,78,3,1950,4.8,0,4,168500
+966,Old Town,flat,85,3,1967,2.8,0,3,182000
+834,Hillview,terraced,73,5,1954,3.5,214,2,92000
+706,Riverside,semi-detached,95,4,1959,8.1,59,2,154500
+898,Hillview,terraced,99,4,2008,6.3,542,2,145500
+92,Station Road,flat,111,4,1991,21.0,0,4,110500
+554,Riverside,detached,80,3,1936,4.7,118,1,184000
+323,Old Town,semi-detached,90,4,1975,8.8,0,5,225500
+394,Hillview,terraced,147,5,1961,11.1,0,3,197500
+332,Old Town,terraced,99,4,1930,5.1,388,3,240500
+967,Station Road,detached,102,4,2003,3.3,53,3,193500
+901,Riverside,detached,100,3,1999,24.1,720,3,149000
+4,Riverside,terraced,101,3,2012,6.4,444,2,243500
+458,Old Town,terraced,103,3,1993,10.0,0,4,214500
+444,Station Road,terraced,168,6,1970,1.6,134,4,328500
+1156,Old Town,semi-detached,96,4,1916,15.8,378,4,195500
+1006,Hillview,flat,94,4,1975,20.7,0,4,120500
+572,Station Road,semi-detached,81,2,1978,6.7,531,3,151000
+1189,Hillview,detached,122,3,1970,9.6,87,3,206000
+216,Old Town,detached,138,5,2018,7.5,99,4,411000
+561,Station Road,terraced,59,3,1912,10.9,318,5,114500
+73,Old Town,semi-detached,64,3,2000,11.9,,3,121000
+425,Riverside,terraced,116,3,1930,9.0,218,3,230000
+1075,Old Town,semi-detached,154,6,2009,15.8,399,3,361000
+3,Old Town,flat,159,6,2007,4.3,0,3,427500
+1101,Old Town,terraced,141,4,1942,11.0,693,5,371500
+494,Riverside,terraced,133,4,2007,0.9,173,4,506000
+242,Riverside,semi-detached,75,3,1982,5.6,137,3,204000
+645,Old Town,terraced,97,4,2005,20.3,81,3,143000
+1001,Old Town,detached,63,2,1962,1.3,268,1,149500
+806,Station Road,detached,77,2,1986,17.1,0,3,91000
+569,Old Town,detached,87,4,1948,6.2,367,2,183500
+909,Old Town,flat,120,4,1977,6.5,0,3,225500
+629,Old Town,flat,85,3,1940,8.5,0,4,228500
+74,Hillview,flat,131,5,1975,2.0,0,4,298500
+118,Hillview,flat,136,4,2010,4.0,0,3,319000
+1080,Station Road,flat,59,2,1910,11.4,,3,64500
+924,Riverside,terraced,92,5,1930,3.9,151,1,194500
+1104,Hillview,flat,87,4,1983,1.7,0,4,206500
+368,Hillview,semi-detached,112,5,1944,5.6,,4,241500
+6,Old Town,semi-detached,106,3,1989,14.7,0,4,194500
+1128,Station Road,terraced,151,6,1986,1.9,115,2,261500
+854,Hillview,terraced,137,4,2011,11.7,0,4,291500
+904,Riverside,detached,73,2,2000,17.9,375,4,190500
+626,Station Road,semi-detached,176,6,1940,3.3,,3,290000
+331,Station Road,terraced,158,6,1924,22.4,128,3,177500
+801,Riverside,terraced,153,5,2005,4.1,0,4,458000
+12,Station Road,detached,224,9,2001,3.4,209,4,470000
+404,Old Town,detached,162,7,2018,1.4,264,3,577000
+957,Old Town,semi-detached,156,6,1998,3.5,226,2,323500
+676,Hillview,semi-detached,99,4,1998,21.8,33,3,141000
+265,Hillview,semi-detached,72,3,1965,3.3,34,2,112000
+605,Old Town,terraced,121,4,1970,4.8,243,3,280500
+57,Old Town,flat,166,6,1988,6.0,0,3,400000
+475,Hillview,flat,139,6,1946,7.6,0,4,223500
+1158,Old Town,flat,110,4,1943,7.9,0,1,161500
+55,Old Town,detached,115,4,2005,10.7,126,3,250500
+493,Old Town,flat,132,7,1975,4.1,0,4,338000
+472,Hillview,terraced,71,5,1998,5.5,154,3,132500
+85,Station Road,flat,116,6,1995,4.1,,3,217000
+1198,Station Road,flat,51,2,1976,9.7,0,3,64000
+1106,Old Town,detached,48,2,1973,4.6,722,1,110000
+126,Riverside,flat,148,6,1918,8.9,0,3,319000
+1179,Old Town,flat,166,6,1983,19.6,0,4,225500
+551,Hillview,detached,96,3,1971,5.1,119,4,276500
+726,Station Road,terraced,90,4,1972,19.4,116,3,110000
+526,Old Town,detached,99,3,1989,6.0,217,3,260500
+152,Old Town,terraced,56,2,2006,10.7,271,4,121000
+858,Hillview,detached,99,5,1973,14.7,0,2,127500
+485,Hillview,terraced,97,3,1938,19.9,684,2,113500
+389,Riverside,terraced,126,5,1973,9.8,49,2,229000
+138,Old Town,terraced,124,6,2014,4.7,,3,340000
+736,Old Town,detached,98,3,1989,2.6,19,2,222000
+173,Hillview,terraced,201,7,1932,15.4,279,3,215500
+497,Riverside,flat,110,5,1991,12.0,0,2,192000
+868,Riverside,terraced,117,6,1982,3.7,586,3,344500
+977,Station Road,semi-detached,97,3,1944,4.9,49,4,204500
+224,Station Road,flat,100,3,1933,9.3,0,1,98500
+878,Old Town,semi-detached,88,3,1976,10.2,153,3,171500
+178,Old Town,flat,89,4,1991,6.6,0,5,208500
+639,Station Road,semi-detached,148,6,1995,15.5,985,3,219500
+745,Old Town,terraced,127,5,1941,20.4,70,3,180000
+588,Old Town,semi-detached,83,3,2001,9.1,0,5,177000
+1066,Station Road,terraced,134,4,1948,5.4,440,4,200000
+980,Station Road,terraced,90,3,1913,4.0,986,3,170000
+440,Hillview,terraced,72,4,1984,7.9,301,4,124000
+732,Hillview,flat,221,7,1946,4.2,0,3,431500
+300,Riverside,semi-detached,118,4,1973,10.4,261,2,190500
+456,Station Road,detached,81,3,1991,2.8,588,3,187500
+1172,Hillview,flat,107,5,1963,7.8,0,3,128500
+51,Old Town,terraced,63,2,2007,5.5,262,3,202000
+963,Station Road,semi-detached,64,2,1935,10.7,0,4,104000
+730,Hillview,flat,82,4,1995,0.6,0,3,234000
+764,Riverside,flat,181,8,1989,8.8,0,3,344000
+33,Station Road,flat,156,5,1957,13.5,0,4,191500
+258,Station Road,semi-detached,92,3,1983,11.1,137,3,132000
+239,Riverside,terraced,113,4,1978,2.4,291,4,366500
+1174,Old Town,semi-detached,164,6,1975,2.4,46,3,456500
+433,Station Road,detached,77,3,1958,9.0,83,4,115500
+874,Riverside,semi-detached,116,5,1993,2.9,406,4,403500
+731,Riverside,terraced,151,6,2005,3.6,349,2,316000
+652,Station Road,detached,147,5,1995,0.4,,2,366500
+556,Hillview,semi-detached,119,5,1984,8.3,258,3,222500
+355,Riverside,terraced,93,2,1973,21.2,0,3,129000
+916,Old Town,flat,85,4,1951,3.3,0,3,205000
+671,Hillview,semi-detached,72,1,1980,10.4,194,5,130500
+369,Hillview,terraced,116,4,1925,6.8,180,4,224000
+1144,Riverside,semi-detached,89,3,1912,7.0,639,4,258500
+1036,Hillview,flat,57,1,1982,5.3,0,3,99000
+487,Station Road,terraced,78,2,1950,8.6,689,3,106500
+867,Station Road,terraced,110,5,2012,15.0,228,3,124500
+920,Station Road,flat,153,5,1951,13.1,0,5,237500
+632,Riverside,terraced,80,3,1978,3.2,225,1,174500
+304,Riverside,semi-detached,131,6,2000,1.7,0,2,333500
+746,Station Road,semi-detached,158,6,1943,11.6,166,2,159500
+953,Riverside,terraced,72,4,1922,3.0,495,4,298000
+996,Hillview,detached,217,8,2010,6.2,232,3,593000
+873,Hillview,flat,94,2,2021,20.6,0,3,130500
+453,Riverside,terraced,93,4,1969,6.6,307,5,254000
+1143,Hillview,flat,155,4,2013,11.8,0,5,252000
+978,Hillview,detached,115,4,1924,6.2,13,4,259000
+654,Station Road,detached,132,5,1993,6.5,188,2,203500
+517,Hillview,flat,121,5,1945,1.3,0,3,399500
+935,Old Town,flat,89,4,1961,2.0,,3,217500
+727,Hillview,detached,110,4,1959,3.0,198,3,264500
+535,Hillview,terraced,102,4,1946,15.4,373,5,198000
+161,Station Road,terraced,146,5,1982,5.2,217,3,227000
+756,Hillview,terraced,87,4,1985,8.6,219,3,146000
+434,Station Road,terraced,176,6,1982,4.9,274,3,329000
+918,Old Town,semi-detached,70,2,1943,11.0,304,4,138000
+1178,Riverside,flat,134,5,2009,12.9,0,3,314000
+818,Old Town,detached,115,4,1984,3.5,0,3,307500
+971,Riverside,terraced,103,4,1985,6.9,123,4,241000
+1028,Old Town,terraced,125,4,2005,6.6,356,4,302000
+465,Station Road,semi-detached,70,2,2014,10.8,248,3,110000
+1061,Riverside,flat,100,5,2018,2.0,0,5,443500
+108,Hillview,flat,150,6,1921,5.3,0,4,274500
+170,Old Town,semi-detached,138,4,1961,9.5,81,3,260500
+386,Old Town,detached,85,3,2010,13.0,337,3,226500
+832,Riverside,terraced,180,6,1953,7.0,250,3,360500
+282,Old Town,detached,126,4,2010,19.4,367,4,279500
+356,Old Town,detached,117,5,1936,7.3,103,4,345500
+234,Hillview,terraced,90,4,1964,2.1,238,3,192000
+13,Station Road,detached,103,4,1999,14.5,,1,103000
+384,Riverside,flat,150,6,1978,10.3,0,3,289000
+251,Riverside,terraced,55,2,1979,7.6,135,5,197500
+930,Riverside,flat,109,4,2007,6.7,0,3,319000
+283,Old Town,detached,120,5,2009,6.6,130,1,247500
+1173,Station Road,flat,109,6,2020,23.8,0,4,132500
+438,Riverside,terraced,114,4,1967,12.0,0,5,252000
+269,Station Road,flat,171,7,1952,13.5,0,3,187500
+887,Riverside,detached,170,7,1969,4.8,287,4,591000
+342,Hillview,semi-detached,135,6,1987,3.9,58,3,288500
+621,Old Town,terraced,78,3,2002,4.8,526,2,143000
+1072,Hillview,detached,125,4,2014,6.0,187,4,344000
+724,Hillview,semi-detached,161,5,1928,3.4,189,4,415500
+986,Riverside,terraced,104,4,1945,6.2,304,2,217000
+447,Station Road,terraced,115,3,1934,8.0,276,4,197000
+742,Station Road,detached,163,7,1996,5.0,152,3,335000
+856,Hillview,flat,46,2,1930,3.6,0,1,63500
+1175,Old Town,semi-detached,55,4,1926,10.5,42,3,92500
+1029,Station Road,detached,162,5,2019,3.2,312,4,431500
+810,Riverside,detached,102,3,2010,8.4,193,4,344000
+573,Riverside,terraced,73,2,1953,4.1,91,3,197500
+869,Hillview,flat,182,6,1965,3.3,0,4,358500
+595,Old Town,flat,54,3,2009,5.1,0,3,157500
+1154,Hillview,detached,128,5,1990,6.9,501,3,236500
+1115,Old Town,terraced,66,2,1960,3.9,104,3,166500
+364,Old Town,flat,96,3,2017,7.7,0,3,224500
+1012,Old Town,semi-detached,165,7,1917,7.6,44,4,392000
+1046,Old Town,flat,111,2,1995,5.9,0,4,339000
+454,Old Town,semi-detached,77,3,1957,8.2,180,5,176500
+375,Riverside,detached,156,6,2023,1.5,,3,665500
+1147,Hillview,flat,108,4,1976,4.7,0,2,191000
+641,Hillview,semi-detached,81,2,2000,6.7,291,2,137000
+122,Hillview,semi-detached,113,2,1999,7.1,290,4,208000
+54,Old Town,semi-detached,187,8,1980,6.0,136,4,477000
+188,Riverside,flat,169,7,1998,3.1,0,5,551500
+583,Station Road,flat,147,5,1977,7.2,0,1,147500
+1176,Hillview,flat,104,3,1993,4.4,0,2,190000
+548,Riverside,semi-detached,63,2,1996,12.8,76,3,129500
+555,Old Town,semi-detached,85,3,1934,6.2,88,4,242000
+287,Old Town,flat,134,6,2001,5.7,0,3,292500
+17,Station Road,semi-detached,127,4,1974,2.5,77,3,223500
+1193,Station Road,detached,90,2,1998,1.1,53,4,241500
+1083,Station Road,detached,62,2,2014,4.5,536,3,136000
+824,Hillview,detached,76,3,1971,4.8,192,5,234500
+598,Old Town,detached,116,5,1974,7.3,164,1,189500
+294,Hillview,detached,104,3,1994,3.4,350,3,244500
+921,Station Road,flat,57,2,1960,6.8,0,5,89500
+702,Hillview,flat,45,1,2011,8.4,0,3,63500
+107,Old Town,detached,100,3,1982,12.5,227,4,193500
+24,Station Road,detached,73,3,1926,4.3,85,4,169000
+70,Hillview,terraced,149,5,1976,1.7,339,2,303000
+662,Riverside,flat,145,6,2008,2.5,0,3,470000
+864,Station Road,terraced,132,5,2003,4.4,419,3,262500
+680,Station Road,terraced,193,8,1962,7.7,393,4,256500
+104,Station Road,terraced,132,6,1940,10.2,273,4,203500
+1033,Hillview,terraced,149,5,1925,10.5,244,5,296500
+790,Station Road,terraced,99,6,1954,8.9,69,3,123500
+620,Station Road,flat,129,5,1991,2.6,0,3,224000
+1139,Riverside,detached,134,4,2018,9.9,0,3,411500
+75,Old Town,flat,96,4,2008,7.3,0,2,196000
+508,Hillview,flat,136,5,1972,4.0,0,5,336000
+1094,Riverside,detached,79,3,1982,9.1,96,5,277000
+219,Station Road,detached,91,4,1957,5.9,473,5,233000
+1071,Old Town,terraced,116,5,2018,6.9,284,4,286000
+1197,Hillview,semi-detached,94,4,1960,2.6,695,2,213000
+266,Station Road,flat,164,7,1963,6.2,0,5,271500
+814,Hillview,flat,100,4,1972,9.4,0,2,138000
+1055,Old Town,detached,136,3,1950,23.7,215,5,316000
+435,Old Town,flat,159,4,1969,23.4,0,4,229000
+111,Station Road,terraced,148,5,1952,8.1,211,3,218500
+941,Old Town,flat,41,1,1961,12.5,0,3,62500
+41,Station Road,flat,149,5,1980,4.4,0,3,240000
+703,Station Road,semi-detached,108,5,1973,11.3,857,4,154000
+277,Station Road,detached,93,2,1986,9.0,215,3,158000
+340,Riverside,semi-detached,87,3,1995,10.5,0,5,251000
+1056,Riverside,detached,99,3,2001,17.9,615,4,271000
+964,Hillview,detached,100,4,1977,3.7,21,5,344500
+186,Riverside,detached,104,4,1997,4.3,234,3,361000
+738,Riverside,semi-detached,129,5,1969,2.9,250,3,383000
+1024,Riverside,flat,40,1,1934,9.7,0,2,68500
+62,Hillview,flat,86,4,1940,2.8,0,1,115000
+661,Riverside,terraced,140,5,1949,3.2,0,3,371000
+388,Hillview,terraced,75,2,1978,8.7,70,5,151000
+1145,Hillview,terraced,82,3,2014,7.3,451,4,207000
+1090,Hillview,semi-detached,155,6,1972,5.5,202,2,265000
+252,Old Town,semi-detached,64,2,1975,4.2,171,3,165000
+1043,Riverside,flat,135,6,1984,15.7,0,3,273500
+774,Station Road,semi-detached,115,4,2018,2.8,217,3,283500
+308,Station Road,flat,116,4,1948,10.3,0,4,154000
+194,Riverside,flat,70,3,1981,2.4,0,5,247500
+503,Hillview,semi-detached,67,2,2002,8.1,309,3,116000
+34,Station Road,semi-detached,132,5,1961,6.4,259,4,242000
+803,Riverside,detached,58,3,1971,8.9,357,3,143500
+58,Old Town,detached,152,5,1968,1.5,40,4,497500
+650,Old Town,detached,112,5,1922,0.9,611,3,411500
+359,Riverside,semi-detached,122,4,2002,10.2,55,3,245500
+46,Hillview,semi-detached,105,4,1999,4.9,93,3,208000
+1031,Old Town,flat,85,4,1930,4.0,0,2,180000
+826,Hillview,flat,101,5,1950,8.5,0,5,173500
+574,Hillview,terraced,76,2,1995,3.4,55,2,129500
+69,Hillview,detached,151,4,1980,5.9,553,3,368000
+319,Station Road,terraced,230,9,1928,17.4,198,3,229000
+292,Hillview,detached,90,1,1997,3.1,72,4,252000
+47,Station Road,semi-detached,156,7,2019,10.0,149,5,318000
+278,Old Town,flat,70,3,2000,8.9,0,2,116500
+1117,Riverside,semi-detached,92,4,2012,12.0,,2,186000
+298,Hillview,semi-detached,63,2,1956,5.8,907,3,158500
+225,Station Road,terraced,116,4,1995,3.1,365,1,208500
+917,Hillview,flat,64,4,1990,9.0,0,3,96500
+762,Station Road,semi-detached,154,6,1965,12.2,232,4,147500
+365,Old Town,detached,92,3,1943,7.9,0,3,286500
+760,Hillview,terraced,139,6,1992,10.2,880,1,170500
+367,Riverside,flat,192,7,1959,3.0,0,2,397500
+1,Hillview,semi-detached,112,5,1992,1.9,707,3,306000
+67,Hillview,terraced,102,4,1972,4.9,263,4,207000
+686,Hillview,terraced,61,2,1944,8.9,85,3,107500
+32,Riverside,flat,116,5,2013,14.2,0,2,203500
+788,Riverside,detached,83,4,1966,13.4,328,3,186000
+295,Riverside,terraced,213,8,1986,19.6,264,3,375000
+114,Hillview,terraced,71,2,2008,1.5,282,2,177500
+246,Riverside,semi-detached,106,4,1936,6.9,270,2,237000
+416,Old Town,detached,87,1,1958,16.0,0,2,144500
+162,Station Road,flat,51,2,2007,3.8,0,4,111000
+412,Riverside,flat,138,3,1940,8.0,0,3,268500
+876,Hillview,flat,148,6,1968,10.9,0,2,157000
+794,Station Road,terraced,107,5,2010,11.3,261,4,164000
+819,Station Road,semi-detached,138,5,2012,3.6,68,4,326500
+1126,Riverside,terraced,110,4,1970,1.4,844,5,465000
+931,Station Road,detached,94,3,1963,1.9,421,3,238000
+248,Station Road,terraced,136,5,1996,23.5,595,4,143000
+1184,Station Road,flat,80,4,1936,9.3,0,3,105000
+1108,Hillview,terraced,127,5,1971,3.4,0,3,216000
+93,Riverside,detached,154,6,1982,12.9,15,3,404000
+382,Riverside,flat,137,5,1954,12.4,0,3,250500
+115,Hillview,semi-detached,98,4,1973,20.7,182,3,116000
+769,Hillview,flat,85,3,1963,8.0,0,2,127000
+255,Hillview,flat,174,7,1921,15.0,,3,211500
+430,Hillview,semi-detached,65,2,1976,5.4,362,2,130000
+589,Old Town,flat,98,3,1939,5.6,0,3,221500
+179,Hillview,semi-detached,112,5,1975,4.9,56,3,197000
+630,Station Road,flat,181,6,1960,1.4,0,2,286500
+390,Hillview,terraced,130,5,1966,11.0,105,3,191000
+133,Station Road,semi-detached,88,4,1953,7.7,440,4,142000
+747,Old Town,detached,142,4,2015,6.7,432,4,463500
+1137,Riverside,flat,121,5,1943,17.4,0,2,223500
+841,Hillview,flat,86,4,2008,3.4,0,3,203000
+290,Old Town,terraced,136,5,1932,21.2,1210,4,200500
+247,Riverside,flat,80,3,1927,11.5,0,3,128500
+553,Station Road,terraced,159,5,2017,5.9,275,5,338000
+90,Riverside,semi-detached,43,2,1957,3.8,740,4,168000
+193,Old Town,flat,135,6,2010,2.2,0,3,513000
+664,Old Town,terraced,119,6,2020,19.6,85,4,225500
+1187,Old Town,flat,154,6,1954,13.3,0,3,223500
+437,Old Town,terraced,93,3,1990,6.3,130,3,202500
+665,Old Town,detached,94,5,1996,7.1,72,4,291500
+640,Hillview,semi-detached,137,6,1992,0.3,318,5,420500
+147,Hillview,semi-detached,160,6,2016,7.0,94,4,352000
+119,Old Town,flat,125,4,1984,16.5,,2,209500
+1159,Old Town,semi-detached,119,3,2009,7.7,424,2,279500
+1185,Old Town,terraced,72,2,1980,4.6,656,2,166500
+675,Old Town,flat,80,5,1981,1.4,0,3,192500
+1160,Station Road,detached,101,4,1925,3.4,314,3,210500
+792,Station Road,semi-detached,127,4,1954,12.8,253,3,150000
+27,Old Town,terraced,74,2,1983,3.1,299,5,215500
+15,Hillview,flat,161,6,2021,4.4,0,5,390000
+1022,Station Road,flat,63,2,1947,1.7,0,1,90500
+83,Old Town,terraced,119,5,1998,6.5,61,3,255000
+720,Hillview,terraced,158,6,1981,4.9,,3,314500
+1007,Station Road,semi-detached,73,4,1990,7.8,101,4,123000
+737,Hillview,detached,167,6,1985,6.1,103,2,329000
+601,Riverside,detached,63,2,1961,1.7,310,3,255500
+274,Hillview,flat,95,4,1978,0.8,0,3,242500
+800,Hillview,terraced,168,6,1966,6.5,407,4,225000
+467,Riverside,detached,93,4,2007,2.8,257,4,438500
+1113,Hillview,detached,177,7,1948,5.7,302,4,359000
+1057,Station Road,terraced,177,6,1977,5.5,500,4,302500
+448,Hillview,semi-detached,84,3,1996,5.9,77,3,144000
+372,Old Town,terraced,79,3,1984,14.9,293,3,109000
+558,Old Town,semi-detached,117,5,1985,6.7,71,3,285000
+272,Station Road,flat,110,4,1977,8.1,0,3,137500
+606,Hillview,terraced,134,5,1988,11.6,437,5,233500
+450,Station Road,terraced,81,3,2015,18.2,396,3,129500
+1034,Riverside,semi-detached,100,3,1939,4.9,345,3,247500
+524,Hillview,terraced,105,5,2006,3.4,213,3,245000
+215,Old Town,flat,132,5,1976,7.5,0,3,290500
+345,Old Town,flat,154,7,1960,2.4,0,3,357000
+1054,Station Road,terraced,124,3,1980,22.9,352,1,110000
+148,Riverside,detached,158,6,2001,5.6,154,3,551500
+413,Old Town,flat,103,4,1994,4.8,0,4,256000
+1084,Old Town,semi-detached,155,5,1923,5.0,400,4,370000
+999,Station Road,semi-detached,117,3,1932,3.4,69,3,204000
+174,Hillview,semi-detached,127,6,1936,10.2,295,3,205500
+811,Old Town,semi-detached,64,2,1964,10.5,106,5,141500
+1005,Station Road,terraced,164,6,1910,10.3,329,2,188500
+306,Hillview,semi-detached,91,5,1954,10.1,,3,155500
+544,Old Town,detached,122,4,1979,4.1,58,3,322500
+862,Riverside,flat,72,3,1967,3.0,0,3,170000
+709,Hillview,flat,102,4,1998,8.5,0,1,120500
+860,Old Town,semi-detached,96,2,1973,2.5,282,4,280500
+286,Old Town,flat,82,3,1967,17.4,0,4,137500
+222,Riverside,semi-detached,134,4,2013,11.5,62,5,397500
+835,Riverside,detached,146,6,1999,4.6,294,2,330500
+23,Hillview,semi-detached,181,5,2011,3.0,242,5,651000
+895,Old Town,detached,101,3,1957,17.9,0,4,194000
+117,Station Road,terraced,125,4,1942,6.0,352,3,214500
+85,Station Road,flat,116,6,1995,4.1,,3,217000
+362,Old Town,detached,110,3,1961,9.2,320,3,231000
+96,Riverside,semi-detached,107,5,1952,8.8,129,3,235000
+1004,Old Town,flat,90,3,1997,13.5,0,3,137500
+262,Station Road,detached,127,5,2008,3.0,191,2,367500
+922,Riverside,semi-detached,197,8,1992,3.2,56,1,461500
+802,Old Town,detached,88,4,1979,7.3,346,3,209000
+1081,Old Town,flat,97,4,2020,7.0,0,3,231500
+180,Riverside,terraced,100,2,1964,23.0,215,2,124500
+103,Station Road,terraced,92,4,1949,6.4,236,5,136500
+575,Hillview,detached,103,4,1951,4.3,106,2,197000
+564,Hillview,terraced,153,6,1948,21.5,255,5,203500
+185,Station Road,flat,38,1,2018,7.1,0,4,83500
+468,Old Town,flat,125,5,1968,6.9,0,3,214500
+982,Station Road,terraced,63,1,1971,13.1,186,3,87500
+945,Hillview,terraced,100,3,1954,13.3,41,1,84000
+72,Station Road,semi-detached,135,4,2020,8.9,276,5,239500
+1086,Riverside,flat,150,7,1983,2.0,0,4,458500
+995,Old Town,detached,135,4,1949,6.7,68,4,342500
+347,Hillview,terraced,124,5,1966,6.3,400,1,145500
+711,Hillview,terraced,107,4,1984,6.0,144,3,181500
+1170,Old Town,flat,72,4,1924,6.0,0,3,145000
+30,Hillview,semi-detached,43,2,1989,9.7,395,2,91500
+976,Riverside,flat,107,6,1987,3.6,0,3,270000
+40,Station Road,semi-detached,73,4,1953,6.8,320,1,92500
+505,Hillview,flat,121,4,2015,5.5,0,4,310000
+158,Old Town,flat,185,6,1979,18.4,0,4,335000
+659,Old Town,terraced,143,5,1972,11.9,79,3,257000
+636,Hillview,semi-detached,143,5,1972,6.9,112,3,239000
+1069,Riverside,flat,67,4,1989,3.3,0,3,203000
+395,Hillview,terraced,98,4,1908,3.0,390,4,286500
+53,Hillview,detached,147,5,1968,5.4,268,4,350500
+820,Riverside,flat,138,5,1991,5.9,0,2,245000
+360,Hillview,semi-detached,107,4,2014,9.7,290,4,218000
+952,Old Town,terraced,69,2,2003,0.8,0,3,186500
+403,Station Road,flat,115,5,2008,9.6,0,3,154000
+422,Old Town,semi-detached,63,3,2017,15.3,110,3,136500
+449,Riverside,semi-detached,45,2,2015,8.7,,4,157500
+678,Old Town,flat,100,5,1996,16.1,0,3,140000
+285,Station Road,terraced,123,4,1965,10.8,255,3,135000
+593,Hillview,semi-detached,127,5,2016,13.0,168,3,241500
+228,Hillview,terraced,121,5,1996,0.6,,4,309000
+354,Old Town,semi-detached,87,1,1998,4.7,0,3,255000
+10,Hillview,semi-detached,78,3,2000,11.1,251,2,118500
+983,Hillview,terraced,115,4,1945,18.7,862,3,168500
+31,Riverside,semi-detached,89,4,1929,14.1,329,5,240000
+1079,Hillview,semi-detached,106,5,2017,10.5,171,4,204000
+692,Station Road,flat,82,4,1952,4.0,0,4,119000
+933,Hillview,flat,153,5,1984,11.9,0,4,223000
+753,Old Town,flat,116,6,2007,6.3,0,5,307000
+335,Hillview,flat,133,5,2002,14.4,0,4,181000
+463,Old Town,semi-detached,98,5,2015,6.0,382,3,253000
+8,Hillview,flat,64,3,1958,9.1,0,4,103500
+518,Hillview,detached,78,2,2010,27.0,62,5,203000
+198,Old Town,flat,99,3,1996,13.8,0,3,160000
+297,Old Town,semi-detached,133,5,1944,4.1,497,3,345500
+393,Riverside,semi-detached,89,4,2014,6.9,207,1,191000
+779,Hillview,flat,103,4,1982,9.6,0,3,145000
+1078,Station Road,semi-detached,124,4,1976,5.6,267,3,227500
+1194,Riverside,detached,60,4,2012,6.4,543,3,212500
+765,Station Road,flat,123,4,1956,11.2,0,4,155500
+511,Station Road,terraced,237,9,1993,2.3,160,3,425500
+781,Station Road,flat,81,3,1987,7.8,,4,141500
+123,Station Road,detached,143,6,2001,15.2,412,4,202500
+689,Station Road,semi-detached,138,6,1983,2.1,129,5,376000
+379,Station Road,flat,139,5,1996,2.4,0,4,271500
+39,Hillview,flat,81,3,1982,5.7,0,5,152500
+1060,Station Road,semi-detached,73,2,1966,5.8,354,1,83000
+786,Station Road,detached,90,4,1966,7.5,553,5,200000
+892,Station Road,detached,79,3,1999,20.5,524,3,111500
+163,Station Road,detached,69,4,1977,1.8,349,3,152500
+68,Station Road,terraced,93,1,1988,8.7,267,3,116000
+125,Station Road,terraced,111,4,1955,15.5,191,3,118500
+552,Station Road,flat,159,6,1985,5.7,0,4,261000
+5,Hillview,terraced,88,4,2016,2.7,624,4,291500
+1065,Old Town,semi-detached,246,9,2014,10.6,517,4,616000
+984,Station Road,detached,80,2,1982,9.3,348,4,155500
+1164,Station Road,terraced,83,4,1952,2.5,209,3,139000
+612,Riverside,terraced,128,5,1963,1.4,90,3,375000
+748,Station Road,flat,139,6,2015,2.7,,3,277500
+288,Old Town,terraced,77,2,1964,16.6,274,5,123000
+749,Hillview,detached,74,3,1952,8.8,345,4,193000
+428,Riverside,terraced,121,4,2009,7.7,211,2,295000
+609,Hillview,semi-detached,80,4,1989,7.6,338,4,156500
+1073,Riverside,flat,106,5,1984,3.2,0,3,287000
+787,Hillview,detached,109,5,1981,4.6,79,1,181000
+799,Riverside,flat,66,4,1957,15.4,0,5,166000
+507,Hillview,flat,163,6,1994,13.4,0,3,229000
+357,Riverside,terraced,207,6,1986,6.7,304,4,583000
+400,Hillview,flat,126,4,1930,3.7,0,1,161500
+1157,Old Town,semi-detached,67,2,1937,11.5,289,1,117500
+353,Station Road,semi-detached,65,3,1985,4.7,33,1,78500
+1114,Riverside,flat,138,7,1958,13.0,0,3,224000
+956,Station Road,flat,89,5,1958,20.8,0,3,84000
+699,Hillview,semi-detached,46,2,1983,4.0,336,4,103500
+919,Old Town,terraced,107,4,2015,10.4,272,1,152500
+668,Riverside,terraced,85,3,2017,12.2,152,4,200500
+261,Riverside,detached,98,4,1987,4.1,0,4,381500
+334,Station Road,terraced,175,6,2005,4.3,179,1,192000
+154,Station Road,semi-detached,139,6,1962,9.3,128,1,122000
+397,Hillview,flat,139,6,2001,3.1,0,2,257500
+502,Hillview,flat,61,2,1922,3.3,0,4,116000
+1135,Riverside,detached,118,4,1974,12.9,22,5,341500
+722,Station Road,semi-detached,102,3,1999,12.9,310,4,154500
+374,Old Town,terraced,139,6,1969,3.5,0,4,396500
+591,Hillview,semi-detached,160,5,1991,8.2,189,4,328500
+313,Station Road,semi-detached,135,5,1946,12.0,533,1,126500
+599,Station Road,semi-detached,141,5,1926,3.3,888,3,302500
+43,Hillview,detached,137,5,1973,8.7,280,4,277500
+646,Station Road,semi-detached,146,5,1969,0.9,340,3,356500
+29,Hillview,terraced,68,3,1913,2.8,0,3,145000
+523,Riverside,flat,100,4,1981,6.5,0,2,195000
+940,Hillview,semi-detached,105,3,1923,9.8,203,5,219500
+763,Old Town,semi-detached,169,6,2006,11.5,137,3,395500
+1026,Hillview,semi-detached,151,4,1964,3.4,142,3,299500
+141,Station Road,semi-detached,98,4,2016,2.4,81,3,227500
+946,Hillview,terraced,62,2,1994,8.3,134,4,110500
+705,Station Road,flat,75,3,1981,14.9,0,3,88500
+993,Hillview,flat,73,4,1952,15.0,0,3,93500
+905,Station Road,terraced,164,6,1912,11.3,62,3,222500
+987,Hillview,flat,68,3,2005,13.0,0,3,99000
+1116,Station Road,terraced,126,5,1961,13.6,436,4,163500
+861,Station Road,terraced,131,4,1935,4.6,53,3,199500
+137,Station Road,semi-detached,147,6,2008,9.2,99,3,285500
+925,Hillview,terraced,91,5,1947,9.9,,4,158000
+855,Hillview,detached,85,3,1962,5.3,140,2,132000
+783,Riverside,flat,137,4,1971,3.6,0,3,322000
+446,Old Town,flat,115,4,1949,5.6,0,3,289500
+670,Station Road,terraced,141,5,1934,0.6,431,4,344500
+744,Station Road,terraced,223,9,1967,4.5,483,4,382000
+273,Station Road,terraced,165,5,1938,7.3,116,3,234000
+1140,Hillview,semi-detached,50,2,2007,5.3,90,4,113500
+520,Old Town,terraced,137,6,1910,11.1,77,4,275000
+378,Hillview,detached,109,5,2014,8.0,154,3,271000
+735,Station Road,detached,139,6,1974,3.3,428,3,299500
+499,Old Town,semi-detached,79,3,1995,7.9,0,5,237500
+615,Riverside,flat,115,5,2007,5.4,0,5,384500
+1141,Station Road,flat,93,4,1937,9.1,0,4,150500
+1134,Riverside,terraced,107,3,1995,8.2,317,4,225500
+1016,Station Road,detached,134,5,1976,11.0,289,3,222500
+1082,Station Road,semi-detached,77,4,1973,4.4,574,3,152000
+677,Riverside,detached,135,5,2015,11.8,221,3,379500
+910,Station Road,terraced,73,3,1968,8.5,258,3,108500
+98,Riverside,terraced,125,3,1951,6.4,27,1,189500
+1015,Riverside,terraced,99,3,1999,1.2,,4,398000
+129,Hillview,detached,152,5,1984,13.1,0,3,249500
+1077,Old Town,terraced,102,4,2017,6.5,0,3,267500
+623,Old Town,flat,166,7,2015,11.9,0,4,439000
+545,Hillview,terraced,170,6,1996,3.6,530,4,386500
+380,Station Road,semi-detached,152,6,1946,4.5,145,2,224000
+985,Old Town,terraced,131,6,1991,10.5,477,3,259500
+204,Old Town,flat,122,4,1952,24.3,0,4,175500
+344,Hillview,detached,116,4,1991,17.3,0,5,210500
+1038,Hillview,detached,145,4,1980,9.8,265,4,359000
+655,Old Town,terraced,117,4,2000,6.8,453,4,274000
+1127,Hillview,flat,107,2,1979,3.4,0,4,234500
+519,Hillview,detached,150,5,2005,8.2,,3,320000
+780,Hillview,flat,135,5,2005,1.2,0,4,311500
+235,Hillview,detached,159,6,1976,6.5,394,4,378500
+489,Station Road,detached,39,3,1952,4.5,202,2,65500
+238,Riverside,terraced,85,3,2005,2.2,134,5,301000
+550,Station Road,detached,155,7,1956,4.1,633,4,368500
+401,Riverside,semi-detached,53,2,1990,6.2,259,3,149000
+571,Old Town,semi-detached,117,4,1985,12.4,69,3,185000
+233,Hillview,semi-detached,139,5,1983,12.2,124,4,244000
+795,Station Road,flat,129,5,1959,8.0,0,5,209500
+683,Station Road,semi-detached,75,2,1936,6.9,355,5,150000
+443,Old Town,terraced,125,5,2000,12.1,195,3,202000
+1138,Station Road,detached,117,3,2016,8.2,99,4,264500
+719,Hillview,terraced,172,5,1947,11.8,625,3,240500
+797,Old Town,flat,116,4,2018,1.2,0,3,395500
+99,Riverside,semi-detached,98,3,2013,4.9,169,2,213500
+515,Old Town,detached,154,5,2003,7.0,83,3,399000
+1195,Hillview,detached,110,4,1968,8.5,431,4,237000
+512,Station Road,detached,71,3,1985,1.9,259,3,166000
+886,Hillview,terraced,80,3,1997,18.3,343,3,82500
+218,Riverside,flat,108,4,2018,14.3,0,4,237500
+361,Old Town,semi-detached,199,8,2005,5.5,142,4,567000
+559,Hillview,semi-detached,175,7,1988,5.4,0,3,328500
+500,Riverside,detached,106,5,2013,2.3,307,5,507500
+1181,Hillview,flat,98,3,1974,4.6,0,3,161000
+226,Old Town,terraced,129,6,1989,4.0,324,5,355500
+19,Hillview,terraced,68,1,1975,7.7,532,3,144000
+169,Hillview,terraced,91,2,1990,5.4,534,4,202500
+1037,Station Road,terraced,163,6,1974,11.2,316,2,168500
+293,Hillview,detached,132,5,1937,10.2,440,3,250500
+1041,Hillview,detached,124,4,1989,3.3,251,4,388000
+398,Station Road,terraced,162,6,1996,11.9,56,2,178500
+1042,Old Town,terraced,87,4,2020,11.3,168,5,229500
+1064,Old Town,semi-detached,125,3,2015,1.1,26,5,599500
+541,Hillview,detached,85,3,1975,5.8,89,5,230000
+329,Old Town,semi-detached,106,4,1947,11.8,86,3,169500
+796,Riverside,terraced,117,4,2014,9.6,752,3,285500
+849,Hillview,terraced,138,6,1939,3.4,334,3,267500
+303,Old Town,flat,120,4,1939,4.4,0,4,319500
+1163,Hillview,flat,173,7,2007,5.9,0,2,247000
+1192,Old Town,flat,224,9,1957,15.4,0,2,269500
+94,Old Town,detached,90,4,1975,4.4,242,2,245000
+214,Riverside,detached,32,1,1982,2.4,786,3,167000
+771,Riverside,flat,85,3,2008,6.6,0,3,234000
+338,Old Town,flat,119,5,1980,12.3,0,3,223000
+426,Hillview,detached,68,1,1950,1.5,0,1,115000
+804,Hillview,semi-detached,129,6,2008,20.3,105,5,304500
+213,Station Road,flat,79,3,1944,2.9,0,4,150500
+619,Hillview,detached,114,5,1947,2.9,411,2,292500
+116,Old Town,semi-detached,236,10,1971,1.1,170,2,535000
+159,Hillview,semi-detached,93,2,1975,6.3,52,4,206500
+1199,Riverside,terraced,109,3,1956,2.9,,3,266000
+113,Hillview,semi-detached,101,2,1983,2.4,332,3,223000
+37,Hillview,flat,142,4,1976,15.6,0,2,161500
+106,Riverside,flat,163,5,2001,3.0,0,1,355500
+363,Hillview,detached,134,5,1984,5.8,65,3,290000
+851,Hillview,detached,70,3,1919,8.9,492,3,144500
+717,Riverside,flat,223,7,2001,0.6,0,3,649000
+757,Station Road,detached,107,4,1964,6.6,306,2,140500
+734,Hillview,terraced,55,3,1950,15.5,178,1,43500
+759,Station Road,semi-detached,142,6,1998,12.6,343,4,210000
+366,Old Town,detached,75,2,1957,2.6,199,5,271000
+979,Station Road,detached,156,5,1982,2.8,5,2,302000
+442,Old Town,semi-detached,108,4,1967,7.4,451,2,211000
+1013,Old Town,detached,67,3,1936,21.2,348,3,110000
+566,Station Road,flat,50,1,1955,12.2,0,3,51500
+352,Riverside,semi-detached,76,2,1989,4.4,249,3,262500
+491,Hillview,flat,97,4,1976,30.9,0,3,137000
+250,Riverside,terraced,166,6,1971,4.3,235,2,357000
+477,Old Town,flat,183,6,1981,5.2,0,3,459000
+635,Hillview,terraced,65,3,1995,1.3,96,5,174000
+1085,Hillview,flat,104,4,1962,10.5,0,4,186500
+407,Hillview,semi-detached,90,3,2014,9.8,27,3,189500
+1124,Riverside,detached,156,6,1963,7.2,54,1,269500
+165,Station Road,semi-detached,100,3,1907,3.7,556,3,226000
+782,Riverside,flat,177,6,2016,6.1,0,2,418000
+455,Old Town,semi-detached,91,4,2013,4.2,114,2,204500
+1095,Hillview,terraced,86,4,1984,10.8,136,5,169000
+1107,Hillview,semi-detached,141,6,2011,5.6,191,3,273000
+1149,Riverside,detached,131,4,1998,6.1,81,3,421000
+84,Hillview,terraced,136,5,1993,5.4,34,1,183000
+1008,Riverside,semi-detached,122,4,1999,10.5,224,5,331500
+296,Hillview,detached,124,6,1973,4.0,125,2,236000
+653,Old Town,semi-detached,127,6,1960,1.2,473,4,436500
+71,Riverside,semi-detached,109,4,1985,1.6,266,3,421000
+644,Station Road,flat,97,3,1977,0.4,0,4,222000
+821,Old Town,detached,109,6,2011,3.4,241,3,377000
+611,Riverside,semi-detached,72,3,2017,12.1,165,5,219000
+960,Hillview,semi-detached,76,2,1913,2.4,258,2,166000
+65,Hillview,terraced,221,8,2005,4.1,460,3,401000
+1131,Riverside,terraced,141,4,1950,14.4,496,5,289000
+1171,Hillview,terraced,98,3,1994,4.4,269,3,170000
+853,Old Town,flat,90,3,1965,0.8,0,4,245500
+938,Hillview,semi-detached,66,3,2021,5.5,585,3,190000
+1119,Hillview,semi-detached,54,3,2016,20.5,317,5,99500
+128,Old Town,flat,99,4,1998,4.4,0,4,263000
+339,Station Road,detached,123,5,1929,3.2,352,1,184000
+2,Hillview,terraced,81,2,1990,6.1,266,5,192500
+949,Hillview,terraced,97,3,2005,12.7,559,2,108500
+540,Riverside,flat,76,3,1970,3.1,0,3,234500
+602,Hillview,terraced,111,4,1982,4.9,290,3,242000
+309,Riverside,flat,133,7,1963,4.8,0,3,257500
+586,Station Road,terraced,72,2,1989,12.1,,3,71500
+1088,Hillview,terraced,107,4,1994,8.6,127,4,215500
+411,Station Road,terraced,157,7,1979,16.6,89,4,195000
+172,Old Town,detached,55,1,1991,8.4,128,3,121000
+418,Hillview,semi-detached,95,4,1960,8.0,645,2,129500
+739,Station Road,terraced,66,2,1986,2.3,202,4,148000
+838,Hillview,flat,55,2,1973,5.1,0,3,92000
+1063,Hillview,terraced,101,4,1953,6.1,63,3,161500
+994,Riverside,detached,113,5,1985,9.6,292,4,270000
+604,Hillview,semi-detached,215,8,1942,7.2,326,1,268000
+1014,Riverside,detached,113,4,1956,9.5,505,4,283000
+883,Old Town,semi-detached,126,5,1956,4.4,102,2,249000
+461,Riverside,flat,55,3,1961,6.1,0,3,146000
+44,Hillview,terraced,114,5,1994,3.7,154,4,295500
+638,Riverside,terraced,116,5,1954,4.5,215,3,254500
+424,Old Town,detached,100,4,1966,6.8,172,3,243000
+728,Station Road,detached,106,3,1960,9.3,599,4,213000
+923,Old Town,flat,138,6,2016,6.5,0,4,394000
+316,Station Road,terraced,105,3,2018,3.9,100,5,294000
+377,Old Town,detached,130,4,1984,1.7,483,2,431000
+525,Hillview,flat,60,2,1977,5.1,0,4,124500
+333,Old Town,detached,192,6,1971,22.5,214,4,357000
+439,Hillview,semi-detached,211,8,1991,2.5,234,4,508500
+1048,Riverside,semi-detached,122,5,1929,12.5,173,4,299500
+151,Old Town,detached,122,5,2001,2.5,107,1,295500
+38,Hillview,semi-detached,64,3,1943,5.1,265,3,137500
+557,Riverside,flat,80,2,1966,5.8,0,3,198000
+926,Hillview,semi-detached,165,4,1970,1.7,600,3,423500
+751,Hillview,detached,105,4,2012,7.2,185,3,251000
+1099,Hillview,terraced,97,3,1978,9.8,198,4,170000
+955,Hillview,terraced,62,2,1990,9.2,96,2,79500
+1093,Hillview,detached,50,2,1996,7.1,362,3,113000
+725,Old Town,flat,140,4,1976,11.9,0,2,185500
+822,Hillview,semi-detached,97,3,1941,20.2,288,1,104500
+410,Riverside,detached,118,5,1982,8.0,367,1,189500
+144,Riverside,flat,77,4,1958,8.6,0,3,136500
+1011,Old Town,flat,162,6,1969,6.8,0,4,337500
+527,Hillview,detached,182,7,1955,5.7,157,5,501500
+1196,Riverside,terraced,142,6,1927,1.6,49,5,708000
+584,Old Town,semi-detached,97,4,2007,1.8,258,5,380000
+567,Hillview,semi-detached,192,7,2012,2.9,300,5,617000
+943,Riverside,semi-detached,128,4,1932,4.8,404,3,402000
+209,Station Road,flat,137,5,1998,26.1,0,4,136500
+857,Hillview,terraced,99,4,1932,6.4,255,3,167500
+441,Hillview,semi-detached,73,3,1970,3.5,0,3,159500
+132,Station Road,semi-detached,202,8,1964,5.6,288,3,390500
+381,Hillview,terraced,187,7,1973,2.4,411,4,409500
+175,Riverside,flat,122,4,1974,7.3,0,2,213500
+534,Old Town,terraced,143,5,2002,8.8,130,3,270000
+704,Hillview,flat,70,2,1962,10.2,0,3,99500
+271,Riverside,semi-detached,143,5,1926,3.9,51,2,362500
+408,Riverside,detached,150,6,1984,7.5,697,4,379000
+1025,Riverside,semi-detached,195,7,1996,13.0,133,4,435500
+124,Old Town,flat,93,5,1986,10.3,0,3,136500
+139,Hillview,flat,95,3,2009,3.7,0,4,234000
+880,Hillview,terraced,112,4,1963,2.8,354,3,244000
+52,Riverside,semi-detached,84,4,1972,12.7,81,3,169500
+733,Old Town,semi-detached,124,4,1983,1.7,55,2,293000
+625,Hillview,flat,134,4,1962,4.4,0,3,203500
+778,Station Road,terraced,166,6,1975,8.9,476,3,219500
+276,Riverside,semi-detached,179,7,1995,7.6,181,3,349500
+785,Station Road,semi-detached,141,5,1967,4.6,299,4,288500
+504,Station Road,flat,68,3,1959,3.5,0,4,125000
+343,Riverside,terraced,220,10,1955,9.6,66,4,461000
+257,Station Road,flat,59,1,2010,5.8,0,3,120000
+183,Old Town,semi-detached,56,3,1985,2.5,155,3,149500
+618,Station Road,flat,109,4,2005,2.7,0,3,189500
+301,Hillview,flat,112,4,2016,2.0,0,3,278000
+959,Station Road,detached,87,2,1957,8.0,231,2,118500
+691,Old Town,semi-detached,117,4,1980,4.6,,3,279500
+49,Hillview,terraced,90,3,1966,8.0,61,2,107500
+241,Riverside,detached,120,3,1924,28.0,184,1,150500
+231,Riverside,semi-detached,51,2,2002,9.1,801,3,133000
+666,Hillview,terraced,83,4,1957,3.6,153,4,186000
+327,Hillview,semi-detached,73,4,1964,16.0,88,3,100500
+718,Old Town,semi-detached,148,6,2007,11.0,594,2,303500
+459,Hillview,detached,106,3,1942,5.4,444,4,273000
+682,Station Road,detached,34,2,1950,4.1,206,5,90000
+807,Old Town,detached,109,4,1952,2.8,294,2,317500
+663,Station Road,terraced,101,5,1975,0.8,65,3,193000
+488,Old Town,detached,89,3,1964,5.8,400,1,159000
+466,Station Road,flat,140,5,1925,10.8,0,3,174000
+164,Old Town,semi-detached,145,5,1992,12.5,394,2,252500
+168,Old Town,semi-detached,76,3,1942,16.1,439,4,134000
+146,Hillview,flat,77,3,1948,6.1,0,3,106500
+207,Station Road,flat,80,4,1970,8.1,0,5,106000
+501,Station Road,terraced,137,4,1965,4.9,217,3,198500
+189,Station Road,terraced,146,4,1992,2.1,347,3,302000
+1059,Riverside,semi-detached,100,5,1998,5.3,244,4,249500
+325,Old Town,detached,86,4,2021,15.0,0,3,188500
+658,Riverside,semi-detached,84,3,1962,10.5,171,4,198000
+1109,Old Town,terraced,64,2,2006,4.9,0,3,153500
+715,Riverside,detached,77,4,1944,5.0,30,3,256500
+1120,Hillview,terraced,98,3,1953,5.9,357,5,195000
+80,Hillview,detached,51,1,1998,6.6,113,3,84000
+1105,Old Town,flat,118,4,1988,10.1,0,3,210500
+688,Old Town,terraced,89,3,1981,18.3,454,4,167000
+167,Station Road,terraced,120,5,1994,5.0,332,3,240500
+230,Hillview,detached,75,3,2010,3.6,274,2,175000
+1167,Hillview,flat,147,7,1994,7.1,0,4,291500
+1074,Hillview,semi-detached,93,4,1954,8.6,133,3,139500
+741,Hillview,terraced,77,2,1957,10.0,520,2,102000
+101,Station Road,flat,173,6,1982,2.2,0,5,368500
+291,Hillview,semi-detached,100,5,2006,2.3,350,1,178000
+445,Old Town,semi-detached,154,6,1978,7.4,270,4,358500
+879,Riverside,flat,75,4,1948,22.4,0,3,110500
+740,Riverside,terraced,127,4,1943,5.0,316,2,242000
+392,Old Town,semi-detached,115,4,1953,8.7,103,5,313500
+87,Hillview,flat,136,5,1940,2.1,0,3,333500
+87,Hillview,flat,136,5,1940,2.1,0,3,333500
+667,Old Town,flat,98,3,1989,5.2,0,3,210500
+1091,Hillview,semi-detached,76,3,1953,9.5,0,3,113500
+476,Station Road,detached,95,4,1944,6.0,284,5,281500
+45,Hillview,flat,57,2,1982,13.8,,3,95500
+789,Station Road,flat,80,3,1928,6.6,0,5,160000
+1003,Old Town,terraced,96,5,2021,8.1,57,4,254500
+25,Riverside,flat,64,1,2003,8.8,0,4,151000
+833,Station Road,semi-detached,88,4,2003,2.6,78,2,163500
+592,Old Town,flat,164,6,1971,7.4,0,3,308500
+1188,Old Town,flat,120,5,2005,7.1,0,3,196000
+974,Old Town,terraced,59,2,1991,16.9,340,4,121500
+110,Old Town,semi-detached,147,5,1929,17.3,417,5,298000
+223,Riverside,terraced,117,5,2019,10.8,29,5,342500
+1053,Old Town,terraced,80,3,2000,19.6,78,2,101500
+723,Hillview,terraced,52,1,1970,18.7,332,4,68000
+56,Hillview,detached,190,7,1993,4.5,274,3,445000
+1190,Old Town,flat,150,5,1985,5.7,0,4,331000
+254,Riverside,terraced,130,4,1995,5.6,500,3,421500
+643,Station Road,terraced,147,5,1968,7.7,475,4,197500
+546,Station Road,detached,128,4,1990,8.9,496,2,193000
+478,Old Town,terraced,172,8,1986,3.3,251,3,439500
+950,Station Road,semi-detached,161,6,1983,9.2,333,4,245500
+844,Hillview,terraced,122,5,1995,0.3,192,4,293000
+64,Hillview,flat,87,3,2003,7.6,0,3,153000
+414,Old Town,terraced,89,3,1957,6.4,0,4,197500
+385,Old Town,semi-detached,129,4,1929,7.9,680,2,265500
+975,Old Town,flat,98,3,1983,2.1,0,3,261000
+885,Hillview,terraced,67,3,1937,1.5,186,1,117500
+452,Hillview,semi-detached,77,3,1954,2.6,114,4,182000
+657,Old Town,semi-detached,152,6,1916,7.9,338,3,314000
+370,Hillview,terraced,82,3,1986,8.4,101,3,134500
+690,Hillview,detached,143,5,1960,4.2,190,2,268000
+220,Riverside,terraced,194,7,1950,2.0,165,1,407000
+1136,Hillview,semi-detached,118,5,1973,10.1,401,3,161000
+22,Riverside,flat,121,5,2009,14.8,0,3,231500
+761,Old Town,terraced,115,5,2017,12.3,324,3,243000
+870,Hillview,terraced,89,4,1976,24.8,144,2,77500
+421,Station Road,semi-detached,88,3,1985,9.2,109,1,101000
+200,Riverside,semi-detached,140,5,1958,9.5,62,4,338000
+451,Station Road,semi-detached,52,2,2002,2.9,563,3,121000
+1020,Old Town,terraced,97,3,2012,3.9,322,3,283000
+912,Hillview,flat,161,7,1999,4.1,0,4,406500
+697,Hillview,flat,147,4,2005,7.0,0,2,194500
+812,Hillview,semi-detached,71,2,1923,6.1,244,2,118000
+1183,Old Town,detached,120,4,2003,12.1,208,3,250500
+911,Station Road,flat,77,1,1992,1.0,0,3,134500
+1050,Station Road,flat,87,3,1994,7.0,0,2,136000
+506,Station Road,flat,154,6,2012,9.3,0,5,273500
+406,Station Road,terraced,135,7,2008,1.3,0,3,308000
+318,Riverside,detached,107,4,2014,3.8,109,4,457000
+184,Station Road,detached,37,2,1978,9.8,169,3,79000
+1125,Old Town,semi-detached,65,2,1972,14.1,30,3,107500
+610,Station Road,flat,112,3,1925,8.6,0,3,160500
+627,Riverside,semi-detached,89,3,2009,11.9,0,2,214500
+486,Riverside,detached,64,3,1934,6.7,336,3,232000
+279,Hillview,detached,98,4,1998,0.7,19,5,361000
+631,Station Road,flat,139,5,1926,4.9,0,3,214500
+21,Old Town,detached,174,6,2009,2.2,195,3,660000
+171,Old Town,flat,101,5,1983,7.7,0,3,177000
+902,Station Road,terraced,85,3,1967,12.6,0,3,94000
+1040,Old Town,terraced,113,5,1966,11.6,131,1,132000
+177,Hillview,detached,93,4,2001,4.7,80,4,232000
+328,Hillview,flat,74,2,1977,7.1,0,3,128000
+707,Station Road,terraced,113,3,1991,12.6,341,3,151500
+471,Station Road,detached,146,4,1975,13.9,87,5,256000
+1118,Riverside,terraced,100,5,2012,8.2,159,2,235500
+267,Old Town,semi-detached,90,4,1960,2.5,168,4,314500
+616,Hillview,semi-detached,141,5,1983,7.6,206,3,272500
+131,Old Town,semi-detached,105,3,2007,5.7,262,3,320500
+866,Old Town,detached,96,4,1933,4.5,45,2,260000
+1162,Hillview,terraced,101,3,1974,24.6,301,3,130500
+1121,Station Road,detached,121,4,1971,5.9,0,2,176000
+490,Old Town,detached,107,3,1989,33.9,40,4,209500
+607,Old Town,terraced,77,3,2000,9.6,36,3,129000
+417,Hillview,terraced,116,5,1966,4.5,207,1,183000
+153,Riverside,detached,116,5,1955,3.4,208,4,374000
+890,Hillview,semi-detached,90,4,1970,11.6,542,5,200000
+850,Old Town,terraced,130,5,1961,14.1,456,2,164500
+280,Riverside,semi-detached,110,4,1993,8.9,,5,327500
+1035,Hillview,detached,108,4,2020,3.9,875,4,372500
+270,Station Road,terraced,79,2,1956,3.9,215,2,110500
+97,Station Road,semi-detached,131,7,2001,10.5,277,3,200000
+211,Station Road,semi-detached,142,4,1970,14.5,172,4,169500
+570,Old Town,terraced,111,4,2009,1.6,252,5,450500
+1168,Old Town,semi-detached,153,6,1944,6.8,78,2,267500
+872,Old Town,detached,52,2,1996,4.7,196,4,181000
+533,Hillview,terraced,179,7,1977,22.9,105,2,185500
+1165,Hillview,flat,155,7,1996,5.3,0,3,283500
+1100,Hillview,semi-detached,95,4,1996,12.1,333,5,235000
+713,Hillview,terraced,84,2,2001,5.1,202,3,163500
+78,Hillview,flat,126,4,1943,11.0,0,3,159000
+264,Hillview,terraced,112,3,1956,14.3,581,3,185500
+811,Old Town,semi-detached,64,2,1964,10.5,106,5,141500
+150,Old Town,flat,172,7,1966,2.1,0,1,265500
+470,Hillview,flat,96,4,1990,3.4,,2,146500
+565,Station Road,flat,142,5,2002,18.1,0,4,204000
+462,Hillview,flat,172,8,1941,3.6,0,3,320000
+897,Hillview,flat,143,7,1967,2.6,0,3,289000
+696,Riverside,flat,115,4,1996,2.3,0,4,405500
+929,Old Town,detached,165,6,1937,11.8,0,3,355500
+587,Riverside,flat,85,4,1916,2.7,0,3,233000
+244,Old Town,terraced,103,5,1994,4.8,,3,215000
+1112,Hillview,terraced,85,3,1953,18.8,342,3,87000
+752,Hillview,flat,95,3,1974,5.6,0,4,172000
+649,Old Town,terraced,150,5,2012,6.7,212,5,452000
+596,Riverside,flat,80,2,2019,6.2,0,2,242000
+314,Hillview,semi-detached,103,3,1945,7.7,336,3,195500
+934,Station Road,terraced,138,5,1957,5.3,27,4,210500
+156,Station Road,terraced,68,2,2000,3.7,186,4,98000
+1151,Hillview,terraced,74,3,2009,12.8,284,3,121500
+1000,Hillview,semi-detached,104,4,1987,2.0,561,3,271500
+1047,Station Road,semi-detached,99,3,2021,4.5,399,4,220500
+26,Old Town,semi-detached,113,6,2020,15.1,431,5,289500
+197,Station Road,flat,92,4,1971,7.1,0,3,113000
+1089,Station Road,flat,82,3,1996,30.9,0,5,96500
+16,Riverside,semi-detached,165,6,1999,6.7,,3,377000
+884,Old Town,terraced,155,6,1985,5.6,299,2,316500
+622,Riverside,flat,76,3,1949,4.6,0,4,179000
+1051,Station Road,flat,119,5,1964,12.2,0,5,178000
+1068,Old Town,semi-detached,101,4,1993,5.1,0,3,260000
+498,Old Town,terraced,170,7,1989,14.5,313,5,342500
+793,Old Town,flat,149,6,2005,7.6,0,4,293000
+965,Riverside,semi-detached,79,3,1988,8.1,151,3,188500
+516,Riverside,flat,150,6,1996,12.5,0,5,355500
+1096,Old Town,detached,94,3,1966,12.8,81,4,214500
+543,Station Road,detached,158,7,1926,4.0,176,4,382000
+457,Old Town,detached,163,8,1998,11.3,194,3,369000
+634,Old Town,flat,134,6,1965,26.4,0,1,134000
+432,Riverside,flat,73,4,2012,10.4,0,3,187500
+628,Station Road,terraced,99,3,1976,1.8,301,4,226500
+729,Riverside,terraced,168,7,1936,4.5,428,3,532500
+210,Old Town,flat,144,6,1984,13.7,,2,208000
+317,Hillview,terraced,104,4,1991,2.9,696,2,189000
+514,Hillview,semi-detached,92,3,2003,9.4,211,5,205500
+830,Riverside,terraced,119,4,1963,12.9,128,3,205500
+320,Hillview,terraced,78,2,2007,1.2,97,2,167000
+1032,Old Town,terraced,129,5,1972,10.8,418,2,180500
+142,Hillview,semi-detached,105,4,1994,8.2,195,3,190500
+1111,Hillview,flat,98,4,1957,3.2,0,2,137000
+754,Station Road,terraced,96,4,1970,3.8,0,3,155500
+1002,Hillview,terraced,134,4,1932,7.8,48,4,257000
+581,Hillview,semi-detached,126,5,1949,7.2,222,3,231500
+563,Hillview,semi-detached,98,3,1971,4.1,99,4,234500
+399,Hillview,detached,68,1,2008,5.2,228,5,212500
+669,Hillview,flat,124,5,1947,11.9,0,2,127000
+253,Hillview,flat,166,7,1957,2.0,0,3,346000
+908,Old Town,semi-detached,135,6,2015,13.4,263,3,281000
+469,Riverside,semi-detached,42,1,1997,3.0,236,3,162000
+915,Hillview,detached,110,4,1971,9.1,102,3,189000
+358,Station Road,flat,114,5,2014,2.9,0,2,200500
+509,Old Town,terraced,117,3,1972,3.0,157,3,216000
+750,Hillview,flat,99,4,1966,2.9,0,4,212000
+130,Riverside,terraced,95,4,2005,3.3,259,3,242000
+145,Old Town,semi-detached,111,4,1977,2.2,0,2,281500
+961,Riverside,detached,115,3,1978,7.1,203,3,311500
+848,Riverside,detached,94,4,2005,8.0,169,2,231500
+716,Station Road,flat,106,4,1968,5.5,0,3,166500
+906,Riverside,detached,99,4,2004,6.0,,3,247000
+1097,Old Town,semi-detached,91,3,1924,0.3,191,5,328000
+236,Hillview,flat,86,2,1975,1.1,0,3,210000
+1062,Riverside,detached,65,2,1955,10.3,,4,155500

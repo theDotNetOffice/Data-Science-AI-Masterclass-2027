@@ -15,6 +15,9 @@ Code for the DotNet Office bootcamp: 10 sections that build one real app, an AI 
 | sections/03-data-statistics-maths/completed | The help desk with a database, a Sales page and an order lookup |
 | sections/03-data-statistics-maths/starter | The same project with TODO lines to fill in |
 | sections/03-data-statistics-maths/exercises | The practice notebook and a small sample of the sales data |
+| sections/04-machine-learning/completed | The help desk with customer predictions, a customer map and a model lab |
+| sections/04-machine-learning/starter | The same project with TODO lines to fill in |
+| sections/04-machine-learning/exercises | The practice notebook, the customer table and the house prices of assignment 2 |
 
 The reply in the picture is an example. Your model will use its own words.
 
@@ -23,6 +26,12 @@ Each new section adds its own folder, and the app grows with it. This is the Sal
 ![The Sales page in section 3](sections/03-data-statistics-maths/sales-page.png)
 
 Section 3 needs the sales data first. See sections/03-data-statistics-maths/DATA.md. Then run `make_database.py` once, `sales_charts.py` once, and `app.py`.
+
+Section 4 predicts who will buy again. This is its Customers page:
+
+![The Customers page in section 4](sections/04-machine-learning/customers-page.png)
+
+It uses the same `data/shop.db` as section 3. Install `sections/04-machine-learning/completed/requirements-ml.txt`, run `choose_model.py` once, and then `app.py`.
 
 ## Run the live app
 

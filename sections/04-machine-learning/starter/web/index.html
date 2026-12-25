@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="logo">?</span> Help desk</div>
+    <nav>
+      <button data-page="tickets-page" class="active">Tickets</button>
+      <button data-page="sales-page">Sales</button>
+      <button data-page="lookup-page">Order lookup</button>
+      <button data-page="customers-page">Customers</button>
+      <button data-page="map-page">Map</button>
+      <button data-page="lab-page">Model lab</button>
+    </nav>
+    <div class="counts">
+      <span><b id="count-all">0</b> tickets</span>
+      <span class="ready"><b id="count-ready">0</b> ready</span>
+      <span class="ask"><b id="count-ask">0</b> with a question</span>
+    </div>
+  </header>
+
+  <main id="tickets-page" class="page columns">
+    <section class="panel">
+      <h1>Write to the shop</h1>
+      <p class="hint">This is what a customer sees.</p>
+      <form id="message-form">
+        <label for="customer">Your name</label>
+        <input id="customer" maxlength="60" required>
+        <label for="message">Your message</label>
+        <textarea id="message" rows="5" maxlength="1000" required></textarea>
+        <button class="primary">Send message</button>
+        <p id="form-error" class="error" role="alert"></p>
+      </form>
+      <p class="hint">Or try an example:</p>
+      <div id="examples"></div>
+    </section>
+
+    <section>
+      <h1>Tickets</h1>
+      <p class="hint">Saved in the database. The newest ticket is on top.</p>
+      <div id="tickets" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <main id="sales-page" class="page" hidden>
+    <div class="title-row">
+      <div><h1>Sales</h1><p class="hint">Real orders of a UK gift shop, December 2009 to December 2011.</p></div>
+      <label class="choose">Country <select id="country"><option value="">All countries</option></select></label>
+    </div>
+    <p id="sales-error" class="error" role="alert"></p>
+    <div class="tiles">
+      <div class="panel"><small>Revenue before returns</small><b id="revenue">...</b></div>
+      <div class="panel"><small>Orders</small><b id="orders">...</b></div>
+      <div class="panel"><small>Typical order, median</small><b id="median">...</b></div>
+      <div class="panel"><small>Average order, mean</small><b id="mean">...</b></div>
+    </div>
+    <div class="panel"><h2>Revenue each month</h2><div id="months" class="months"></div><p id="months-note" class="hint note"></p></div>
+    <div class="columns even">
+      <div class="panel"><h2>Most sold products</h2><div id="top-products"></div></div>
+      <div class="panel"><h2>When do orders come in?</h2><img src="/charts/chart-hours.png" alt="Heat map of orders by weekday and hour"></div>
+    </div>
+  </main>
+
+  <main id="lookup-page" class="page columns" hidden>
+    <section class="panel">
+      <h1>Order lookup</h1>
+      <p class="hint">Type an order number from the sales history.</p>
+      <form id="lookup-form">
+        <label for="number">Order number</label>
+        <input id="number" value="536365" inputmode="numeric" maxlength="10" required>
+        <button class="primary">Find order</button>
+        <p id="lookup-error" class="error" role="alert"></p>
+      </form>
+      <div id="similar" hidden>
+        <h2>Bought by the same customers</h2>
+        <p class="hint" id="similar-name"></p>
+        <div id="similar-list"></div>
+      </div>
+    </section>
+    <section>
+      <h1 id="order-title">Order</h1>
+      <p class="hint" id="order-summary">Press Find order.</p>
+      <div class="lines"><table class="panel" id="order-lines" hidden>
+        <thead><tr><th>Product</th><th>Pieces</th><th>Price</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+    </section>
+  </main>
+
+  <main id="customers-page" class="page columns" hidden>
+    <section class="panel">
+      <h1>Customers</h1>
+      <p class="hint">Will they buy again in the next 90 days?</p>
+      <form id="customer-form">
+        <label for="customer-number">Customer number</label>
+        <input id="customer-number" value="17850" inputmode="numeric" maxlength="8" required>
+        <button class="primary">Show customer</button>
+        <p id="customer-error" class="error" role="alert"></p>
+      </form>
+      <h2 class="gap">Worth a call</h2>
+      <p class="hint">They spent a lot, and they may not come back.</p>
+      <div id="calls"></div>
+    </section>
+    <section id="customer-card" hidden>
+      <div class="columns even first">
+        <div class="panel">
+          <div class="top"><h1 id="customer-title"></h1><span id="customer-group" class="status"></span></div>
+          <div class="gauge">
+            <svg viewBox="0 0 200 112"><path d="M20 100 A80 80 0 0 1 180 100" pathLength="100"/><path id="gauge" d="M20 100 A80 80 0 0 1 180 100" pathLength="100"/></svg>
+            <b id="chance"></b>
+          </div>
+          <p id="chance-text" class="big"></p>
+          <p id="forecast" class="hint"></p>
+        </div>
+        <div class="panel"><h2>Why does the model think so?</h2><div id="reasons"></div><p class="hint note">Green pushes the chance up, orange pushes it down.</p></div>
+      </div>
+      <div class="panel facts" id="facts"></div>
+      <div class="panel" id="sliders">
+        <h2>What if?</h2>
+        <label>Days since the last order <b id="value-days_since_order"></b><input type="range" name="days_since_order" min="0" max="700"></label>
+        <label>Orders <b id="value-orders"></b><input type="range" name="orders" min="1" max="160"></label>
+        <label>Orders in the last 90 days <b id="value-recent_orders"></b><input type="range" name="recent_orders" min="0" max="30"></label>
+        <label>Money spent <b id="value-total_spend"></b><input type="range" name="total_spend" min="0" max="320"></label>
+      </div>
+      <p class="hint">The model learned from one autumn. After Christmas, fewer people buy, so trust the order of the list more than the exact number.</p>
+    </section>
+  </main>
+
+  <main id="map-page" class="page" hidden>
+    <div class="title-row">
+      <div><h1>Customer map</h1><p class="hint" id="map-note"></p></div>
+      <label class="choose">Groups <b id="group-value">4</b> <input type="range" id="group-count" min="2" max="6" value="4"></label>
+    </div>
+    <p id="map-error" class="error" role="alert"></p>
+    <div class="columns map-columns">
+      <div class="panel"><canvas id="map" width="1100" height="760"></canvas><p class="hint note" id="map-hover">Move over a dot, or click it.</p></div>
+      <div id="group-cards"></div>
+    </div>
+  </main>
+
+  <main id="lab-page" class="page columns" hidden>
+    <section class="panel">
+      <h1>Model lab</h1>
+      <p class="hint">Every click trains a fresh model.</p>
+      <label for="model-name">Model</label>
+      <select id="model-name">
+        <option>Logistic regression</option><option>Decision tree</option><option>Random forest</option>
+        <option>XGBoost</option><option>KNN</option><option>SVM</option><option>Naive Bayes</option>
+      </select>
+      <label id="depth-box">Depth, questions in a row <b id="depth-value"></b><input type="range" id="depth" min="1" max="20" value="4"></label>
+      <label id="neighbours-box">Neighbours <b id="neighbours-value"></b><input type="range" id="neighbours" min="1" max="60" value="5"></label>
+      <button id="train" class="primary">Train the model</button>
+      <p id="lab-error" class="error" role="alert"></p>
+      <h2 class="gap">Best tries, exam score</h2>
+      <div id="best-tries"></div>
+    </section>
+    <section id="lab-result" hidden>
+      <div class="panel scores">
+        <h1 id="lab-title"></h1>
+        <p id="lab-note" class="hint"></p>
+        <div class="score"><span>Training customers</span><div><i id="training-bar"></i></div><b id="training-score"></b></div>
+        <div class="score exam"><span>Exam, new customers</span><div><i id="exam-bar"></i></div><b id="exam-score"></b></div>
+      </div>
+      <div class="columns even">
+        <div class="panel" id="depth-panel"><h2>Score for each depth</h2><svg id="depth-chart" viewBox="0 0 600 332"></svg><div class="key"><span>training</span><span class="exam">exam</span></div></div>
+        <div class="panel"><h2>The exam in detail</h2>
+          <table id="exam-table">
+            <thead><tr><th></th><th>Stayed away</th><th>Came back</th></tr></thead>
+            <tbody>
+              <tr><td>We said no</td><td id="true_no" class="good"></td><td id="false_no" class="bad"></td></tr>
+              <tr><td>We said yes</td><td id="false_yes" class="bad"></td><td id="true_yes" class="good"></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Tickets: made-up customers. Sales: Online Retail II, D. Chen, UCI Machine Learning Repository, CC BY 4.0. © DotNet Office</footer>
+
+  <template id="ticket-template">
+    <article class="ticket">
+      <div class="top"><b class="name"></b><span class="status"></span></div>
+      <p class="message"></p>
+      <div class="order"></div>
+      <button class="buyer" hidden></button>
+      <div class="draft" hidden><small>Draft, a person checks it before it is sent</small><p></p></div>
+      <button class="write">Write a draft</button>
+      <p class="error" role="alert"></p>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+  <script src="sales.js"></script>
+  <script src="customers.js"></script>
+</body>
+</html>
