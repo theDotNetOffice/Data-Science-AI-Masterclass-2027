@@ -12,10 +12,17 @@ Code for the DotNet Office bootcamp: 10 sections that build one real app, an AI 
 | sections/02-python-for-ai/completed | The first live help desk: an HTML page with a FastAPI backend |
 | sections/02-python-for-ai/starter | The same project with TODO lines to fill in |
 | sections/02-python-for-ai/exercises | The practice notebook and its data |
+| sections/03-data-statistics-maths/completed | The help desk with a database, a Sales page and an order lookup |
+| sections/03-data-statistics-maths/starter | The same project with TODO lines to fill in |
+| sections/03-data-statistics-maths/exercises | The practice notebook and a small sample of the sales data |
 
 The reply in the picture is an example. Your model will use its own words.
 
-Each new section adds its own folder, and the app grows with it.
+Each new section adds its own folder, and the app grows with it. This is the Sales page of section 3:
+
+![The Sales page in section 3](sections/03-data-statistics-maths/sales-page.png)
+
+Section 3 needs the sales data first. See sections/03-data-statistics-maths/DATA.md. Then run `make_database.py` once, `sales_charts.py` once, and `app.py`.
 
 ## Run the live app
 
@@ -43,7 +50,7 @@ Choose Gemini or Ollama in `.env` before you press **Write a draft**. The app op
 
 ## Good to know
 
-- The customers, orders and messages are made up.
+- The help desk customers, their orders and messages are made up. The sales data is real: Online Retail II by D. Chen, UCI Machine Learning Repository, CC BY 4.0.
 - `.env` holds your key. It is in `.gitignore` and must never be committed.
 - Tested on Python 3.12 and 3.14.
 
