@@ -14,7 +14,7 @@ def small_cnn():
         return [nn.Conv2d(before, after, kernel_size=3, padding=1), nn.BatchNorm2d(after), nn.ReLU(), nn.MaxPool2d(2)]
 
     return nn.Sequential(
-        *look(3, 64),  # TODO 1: four looks. From 3 to 16, from 16 to 32, from 32 to 64, and from 64 to 64
+        *look(3, 16), *look(16, 64),  # TODO 1: four looks. From 3 to 16, 16 to 32, 32 to 64, and 64 to 64
         nn.AdaptiveMaxPool2d(1), nn.Flatten(),  # one strong signal anywhere in the photo is enough
         nn.Dropout(0.3), nn.Linear(64, 2),
     )
