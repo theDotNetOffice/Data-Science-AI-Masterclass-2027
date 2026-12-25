@@ -18,6 +18,9 @@ Code for the DotNet Office bootcamp: 10 sections that build one real app, an AI 
 | sections/04-machine-learning/completed | The help desk with customer predictions, a customer map and a model lab |
 | sections/04-machine-learning/starter | The same project with TODO lines to fill in |
 | sections/04-machine-learning/exercises | The practice notebook, the customer table and the house prices of assignment 2 |
+| sections/05-deep-learning/completed | The help desk with a network lab, a photo check and 900 parcel photos |
+| sections/05-deep-learning/starter | The same project with TODO lines to fill in. Copy data/parcels from the completed project |
+| sections/05-deep-learning/exercises | The practice notebook with a small build for handwritten numbers |
 
 The reply in the picture is an example. Your model will use its own words.
 
@@ -32,6 +35,12 @@ Section 4 predicts who will buy again. This is its Customers page:
 ![The Customers page in section 4](sections/04-machine-learning/customers-page.png)
 
 It uses the same `data/shop.db` as section 3. Install `sections/04-machine-learning/completed/requirements-ml.txt`, run `choose_model.py` once, and then `app.py`.
+
+Section 5 lets the app look at photos. This is its Photo check page:
+
+![The Photo check page in section 5](sections/05-deep-learning/photo-check-page.png)
+
+It needs `data/shop.db` and `data/customer_model.joblib` from section 4. Install `sections/05-deep-learning/completed/requirements-dl.txt`, run `photo_check.py` once, and then `app.py`. The parcel photos were made with a 3D program, so there are no private photos in this repo.
 
 ## Run the live app
 

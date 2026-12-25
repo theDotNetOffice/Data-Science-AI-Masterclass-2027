@@ -9,3 +9,5 @@ practice-files/
 expenses.json
 *.db
 *.joblib
+*.pt
+ticket-photos/
