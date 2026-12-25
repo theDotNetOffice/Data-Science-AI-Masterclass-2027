@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="logo">?</span> Help desk</div>
+    <div class="counts">
+      <span><b id="count-all">0</b> tickets</span>
+      <span class="ready"><b id="count-ready">0</b> ready</span>
+      <span class="ask"><b id="count-ask">0</b> with a question</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h1>Write to the shop</h1>
+      <p class="hint">This is what a customer sees.</p>
+      <form id="message-form">
+        <label for="customer">Your name</label>
+        <input id="customer" maxlength="60" required>
+        <label for="message">Your message</label>
+        <textarea id="message" rows="5" maxlength="1000" required></textarea>
+        <button class="primary">Send message</button>
+        <p id="form-error" class="error" role="alert"></p>
+      </form>
+      <p class="hint">Or try an example:</p>
+      <div id="examples"></div>
+    </section>
+
+    <section>
+      <h1>Tickets</h1>
+      <p class="hint">This is what the help desk sees. The newest ticket is on top.</p>
+      <div id="tickets" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>Practice shop, made-up customers and orders. © DotNet Office</footer>
+
+  <template id="ticket-template">
+    <article class="ticket">
+      <div class="top"><b class="name"></b><span class="status"></span></div>
+      <p class="message"></p>
+      <div class="order"></div>
+      <div class="draft" hidden><small>Draft, a person checks it before it is sent</small><p></p></div>
+      <button class="write">Write a draft</button>
+      <p class="error" role="alert"></p>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

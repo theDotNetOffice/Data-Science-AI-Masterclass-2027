@@ -1,0 +1,42 @@
+:root {
+  --navy: #12234f; --blue: #2456c7; --ink: #17213a; --muted: #5a6782; --line: #d9e1f0; --back: #f2f5fb;
+  --green: #14734f; --green-back: #dcf5ea; --orange: #8a4b08; --orange-back: #fdebd3; --red: #b3263a;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--back); color: var(--ink); font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+header { display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between; padding: 14px 32px; background: var(--navy); color: white; }
+.brand { font-size: 22px; font-weight: 700; }
+.logo { display: inline-grid; place-items: center; width: 34px; height: 34px; margin-right: 8px; border-radius: 50%; background: #f59a3c; color: var(--navy); }
+.counts { display: flex; flex-wrap: wrap; gap: 20px; }
+main { flex: 1; width: 100%; max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: grid; grid-template-columns: 380px 1fr; gap: 32px; align-items: start; }
+h1 { margin: 0; font-size: 22px; color: var(--navy); }
+.hint { margin: 2px 0 14px; color: var(--muted); }
+form + .hint { margin-top: 18px; }
+.panel, .ticket { background: white; border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+label { display: block; margin: 12px 0 4px; font-weight: 600; }
+input, textarea { width: 100%; padding: 10px 12px; border: 1px solid #aab6cf; border-radius: 8px; font: inherit; color: inherit; resize: vertical; }
+button { padding: 10px 18px; border: 1px solid var(--blue); border-radius: 8px; background: white; color: var(--blue); font: inherit; font-weight: 600; cursor: pointer; }
+button:hover { background: #eaf0fd; }
+button:disabled { opacity: .6; cursor: wait; }
+button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #9db7ee; outline-offset: 1px; }
+button.primary { width: 100%; margin-top: 16px; background: var(--blue); color: white; }
+button.primary:hover { background: #1c45a3; }
+#examples { display: grid; gap: 8px; }
+#examples button { text-align: left; border-color: var(--line); color: var(--ink); font-weight: 400; }
+#tickets { display: grid; gap: 16px; }
+.ticket { border-radius: 14px; }
+.ticket.new { animation: arrive .5s ease-out; }
+@keyframes arrive { from { opacity: 0; transform: translateY(-14px); } }
+@media (prefers-reduced-motion: reduce) { .ticket.new { animation: none; } }
+.top { display: flex; justify-content: space-between; gap: 12px; font-size: 18px; }
+.status { padding: 2px 12px; border-radius: 99px; font-size: 14px; font-weight: 600; background: var(--orange-back); color: var(--orange); white-space: nowrap; }
+.status.ready { background: var(--green-back); color: var(--green); }
+.message { margin: 8px 0 12px; overflow-wrap: anywhere; }
+.order { margin-bottom: 14px; padding: 10px 14px; border-radius: 8px; background: var(--back); color: var(--muted); }
+.draft { margin-bottom: 14px; padding: 12px 16px; border: 1px solid #b9cbf3; border-radius: 10px; background: #eef3fe; }
+.draft small { color: var(--muted); }
+.draft p { margin: 4px 0 0; white-space: pre-line; overflow-wrap: anywhere; }
+.error { margin: 8px 0 0; color: var(--red); }
+.error:empty { display: none; }
+footer { padding: 16px 32px; color: var(--muted); font-size: 14px; text-align: center; }
+@media (max-width: 860px) { main { grid-template-columns: 1fr; padding: 20px 16px; } header { padding: 14px 16px; } }

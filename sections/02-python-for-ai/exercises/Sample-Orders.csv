@@ -1,0 +1,21 @@
+order_id,customer,item,quantity,price,status
+10501,Meera,Blanket,4,32.00,delivered
+10502,Julia,Wall clock,1,24.00,delivered
+10503,Julia,Tea pot,2,18.50,delivered
+10504,Nina,Wall clock,4,24.00,delivered
+10505,Tom,Candle,4,3.20,delivered
+10506,Leo,Wall clock,1,24.00,cancelled
+10507,Asha,Lamp,2,27.40,delivered
+10508,Sara,Tea cup,4,12.75,delivered
+10509,Ken,Wall clock,3,24.00,cancelled
+10510,Tom,Tea cup,2,12.75,delivered
+10511,Julia,Wall clock,1,24.00,cancelled
+10512,Ken,Tea pot,2,18.50,in transit
+10513,Ravi,Lamp,,27.40,cancelled
+10514,Ravi,Vase,3,15.25,delivered
+10515,Leo,Tea cup,1,12.75,cancelled
+10516,Julia,Photo frame,4,9.90,delivered
+10517,Sara,Vase,1,15.25,delivered
+10518,Meera,Lamp,3,27.40,delivered
+10519,Nina,Vase,1,15.25,delivered
+10520,Ravi,Blanket,3,32.00,cancelled
