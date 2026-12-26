@@ -1,0 +1,4 @@
+# Three new packages for Section 6
+transformers==5.27.1
+nltk==3.10.4
+simplemma==2.0.0

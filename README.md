@@ -21,6 +21,9 @@ Code for the DotNet Office bootcamp: 10 sections that build one real app, an AI 
 | sections/05-deep-learning/completed | The help desk with a network lab, a photo check and 900 parcel photos |
 | sections/05-deep-learning/starter | The same project with TODO lines to fill in. Copy data/parcels from the completed project |
 | sections/05-deep-learning/exercises | The practice notebook with a small build for handwritten numbers |
+| sections/06-nlp/completed | The help desk that sorts its tickets, with a Text lab. Copy data/parcels from section 5 |
+| sections/06-nlp/starter | The same project with TODO lines to fill in. Copy data/parcels from section 5 |
+| sections/06-nlp/exercises | The practice notebook, and the text messages for the spam filter of assignment 3 |
 
 The reply in the picture is an example. Your model will use its own words.
 
@@ -41,6 +44,12 @@ Section 5 lets the app look at photos. This is its Photo check page:
 ![The Photo check page in section 5](sections/05-deep-learning/photo-check-page.png)
 
 It needs `data/shop.db` and `data/customer_model.joblib` from section 4. Install `sections/05-deep-learning/completed/requirements-dl.txt`, run `photo_check.py` once, and then `app.py`. The parcel photos were made with a 3D program, so there are no private photos in this repo.
+
+Section 6 teaches the app to read. This is the attention page of its Text lab:
+
+![The attention page in section 6](sections/06-nlp/attention-page.png)
+
+It needs `shop.db`, `customer_model.joblib` and `photo_model.pt` from the data folder of section 5. Install `sections/06-nlp/completed/requirements-nlp.txt`, run `ticket_sorter.py`, `word_vectors.py` and `ticket_reader.py` once, and then `app.py`. The tickets were written for this course, so there are no private messages in this repo.
 
 ## Run the live app
 
@@ -69,6 +78,7 @@ Choose Gemini or Ollama in `.env` before you press **Write a draft**. The app op
 ## Good to know
 
 - The help desk customers, their orders and messages are made up. The sales data is real: Online Retail II by D. Chen, UCI Machine Learning Repository, CC BY 4.0.
+- Word vectors in section 6: GloVe by J. Pennington, R. Socher and C. Manning, PDDL. Language model: all-MiniLM-L6-v2, Apache 2.0. Text messages of assignment 3: SMS Spam Collection by T. Almeida and J. Hidalgo, UCI Machine Learning Repository, CC BY 4.0, changed: copies, messages for adults, phone numbers and addresses were removed.
 - `.env` holds your key. It is in `.gitignore` and must never be committed.
 - Tested on Python 3.12 and 3.14.
 
