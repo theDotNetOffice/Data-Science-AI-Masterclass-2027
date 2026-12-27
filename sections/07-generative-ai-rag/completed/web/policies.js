@@ -40,22 +40,26 @@ function bubble(className, text) {
 find("chat-form").onsubmit = async (event) => {
   event.preventDefault();
   const question = find("chat-input").value.trim();
-  const usePolicies = find("use-policies").checked;
+  const prompt = find("chat-form").elements.prompt.value;
   const button = find("chat-form").querySelector("button");
   button.disabled = true;
   find("chat").querySelector(".hint")?.remove();
   bubble("customer", question);
-  const box = bubble(usePolicies ? "shop" : "shop alone", "");
+  const box = bubble(prompt === "no policies" ? "shop alone" : "shop", "");
   const answer = makeBox("p", "waiting", "");
   const below = makeBox("div", "sources");
-  box.append(answer, below);
+  box.append(makeBox("small", "kind", prompt), answer, below);
+  let text = "";
   try {
-    for await (const line of linesOf("/api/policies/ask", { question, use_policies: usePolicies })) {
+    for await (const line of linesOf("/api/policies/ask", { question, prompt })) {
       if (line.sources) below.append(...line.sources.map(sourceLink));
-      if (line.text) answer.textContent += line.text;
+      if (line.text) {
+        text += line.text;
+        answer.textContent = text.trim();
+      }
       if (line.problem) answer.textContent = line.problem;
       if (line.invented?.length) box.append(makeBox("small", "warning", `Be careful: ${line.invented.join(", ")} is not in our policies.`));
-      if (line.invented && usePolicies) markUsed(box, answer.textContent);
+      if (line.invented) markUsed(box, text);
       box.scrollIntoView({ block: "nearest" });
     }
   } catch (error) {
@@ -65,7 +69,7 @@ find("chat-form").onsubmit = async (event) => {
   button.disabled = false;
 };
 
-// The model writes [1] behind its answer. We light up the source with this number.
+// The model writes [1] at the end of its answer. We light up the source with this number.
 function markUsed(box, text) {
   const used = [...text.matchAll(/\[(\d+)\]/g)].map((found) => found[1]);
   for (const link of box.querySelectorAll(".source")) link.classList.toggle("used", used.includes(link.dataset.number));

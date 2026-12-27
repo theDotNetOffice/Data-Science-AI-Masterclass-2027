@@ -14,13 +14,19 @@ def provider():
     return name
 
 
+def model_name():
+    if provider() == "gemini":
+        return os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+    return os.getenv("OLLAMA_MODEL", "qwen3.5:4b")
+
+
 # ---------- Ollama: a model on your own computer ----------
 
 def open_ollama(question):
     """Send one question to Ollama and return the open connection."""
     request = urllib.request.Request(
         os.getenv("OLLAMA_URL", "http://localhost:11434") + "/api/generate",
-        data=json.dumps({"model": os.getenv("OLLAMA_MODEL", "qwen3.5:4b"), **question}).encode("utf-8"),
+        data=json.dumps({"model": model_name(), **question}).encode("utf-8"),
         headers={"Content-Type": "application/json"},
     )
     # The first answer is slow, because the model is loaded into memory.
@@ -48,8 +54,7 @@ def gemini_question(prompt, system, form, temperature):
     if form:
         config.response_mime_type = "application/json"
         config.response_schema = form
-    model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
-    return genai.Client(api_key=os.getenv("GEMINI_API_KEY")), {"model": model, "contents": prompt, "config": config}
+    return genai.Client(api_key=os.getenv("GEMINI_API_KEY")), {"model": model_name(), "contents": prompt, "config": config}
 
 
 # ---------- What the rest of our app uses ----------

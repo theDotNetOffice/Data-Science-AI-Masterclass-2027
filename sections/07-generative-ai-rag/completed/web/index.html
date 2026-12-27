@@ -359,7 +359,11 @@
       <form id="chat-form">
         <input id="chat-input" aria-label="Your question" maxlength="400" value="Can I send back a mug after 40 days?" required>
         <button class="primary">Ask</button>
-        <label class="tick"><input type="checkbox" id="use-policies" checked> Look into our policies first</label>
+        <div class="prompt-choice">
+          <label><input type="radio" name="prompt" value="no policies"> No policies</label>
+          <label><input type="radio" name="prompt" value="first prompt"> Our policies, first prompt</label>
+          <label><input type="radio" name="prompt" value="careful prompt" checked> Our policies, careful prompt</label>
+        </div>
       </form>
     </div>
 

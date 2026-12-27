@@ -245,6 +245,12 @@ nav button { padding: 9px 7px; font-size: 14.5px; }
 .bubble.shop { align-self: flex-start; background: #eef3fe; border: 1px solid #b9cbf3; border-bottom-left-radius: 4px; }
 .bubble.alone { background: var(--orange-back); border-color: #f1c391; }
 .waiting:empty::after { content: "..."; color: var(--muted); }
+.prompt-choice { display: flex; flex-wrap: wrap; gap: 8px; grid-column: 1 / -1; }
+.prompt-choice label { margin: 0; padding: 7px 16px; border: 1px solid #b9cbf3; border-radius: 99px; background: white; font-size: 15px; font-weight: 600; cursor: pointer; }
+.prompt-choice label:has(:checked) { background: var(--blue); border-color: var(--blue); color: white; }
+.prompt-choice label:has(:focus-visible) { outline: 3px solid var(--orange); }
+.prompt-choice input { position: absolute; opacity: 0; width: 1px; }
+.bubble .kind { display: block; margin-bottom: 4px; color: var(--muted); font-size: 13px; }
 .sources { display: flex; flex-wrap: wrap; gap: 8px; }
 .bubble .sources, .draft .sources { margin-top: 10px; }
 .sources:empty { display: none; }

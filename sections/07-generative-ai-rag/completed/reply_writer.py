@@ -21,15 +21,18 @@ HOW_TO_FILL = """Read the message and fill in the form.
 topic: what the message is about.
 feeling: upset if something went wrong and the customer is angry, sad or ironic. happy only if the customer is really glad. In all other cases calm.
 order_id: the order number in the message, or null.
-reply: your answer to the customer.
+reply: your answer to the customer. About the order, say only what you can read here.
 
 Examples:
-Message: Wow, already the third wrong parcel. You are the best!
+Customer Ana writes: Wow, already the third wrong parcel. You are the best!
 topic: damaged, feeling: upset, order_id: null
-Message: The lamp is on my desk and it looks lovely. Do you have it in blue?
+reply: Hi Ana, I am very sorry that this happened again. Could you please send me the order number? A colleague will look at it today.
+Customer Jo writes: The lamp is on my desk and it looks lovely. Do you have it in blue?
 topic: question, feeling: happy, order_id: null
-Message: Hello, please send order 11300 to my office.
-topic: change, feeling: calm, order_id: 11300"""
+reply: Hi Jo, I am glad that you like the lamp. A colleague will check if we have it in blue.
+Customer Kim writes: Hello, please send order 11300 to my office.
+topic: change, feeling: calm, order_id: 11300
+reply: Hi Kim, thank you for your message. Please send me the address of your office. A colleague will check if we can still change it."""
 
 
 class Reply(BaseModel):
@@ -67,13 +70,6 @@ class Feeling(BaseModel):
     feeling: Literal["calm", "happy", "upset"]
 
 
-class ReasonFirst(BaseModel):
-    """A model writes from left to right. So it can use its own reason when it chooses the feeling."""
-
-    reason: str
-    feeling: Literal["calm", "happy", "upset"]
-
-
 def ask_feeling(prompt, form, system=None):
     return form.model_validate_json(ask(prompt, system=system, form=form, temperature=0)).feeling
 
@@ -84,8 +80,6 @@ def feeling_exam():
         "word lists": lambda text: most_words(text.lower(), FEELING_WORDS, "calm"),
         "only the question": lambda text: ask_feeling(f"Message: {text}\nWhat is the feeling of this customer?", Feeling),
         "rules and examples": lambda text: ask_feeling(f"Message: {text}\nFill in only the feeling.", Feeling, HOW_TO_FILL),
-        "and a reason first": lambda text: ask_feeling(
-            f"Message: {text}\nFill in a reason with at most ten words, and then the feeling.", ReasonFirst, HOW_TO_FILL),
     }
     print(f"\nThe feeling exam, {len(exam)} messages:")
     for name, read in ways.items():
