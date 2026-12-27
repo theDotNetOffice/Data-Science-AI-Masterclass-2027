@@ -1,0 +1,6 @@
+order_id,customer,item,quantity,price,status
+10480,Asha,Tea pot,1,18.50,delivered
+10481,Tom,Wall clock,1,24.00,delivered
+10482,Meera,Tea cup,2,12.75,delivered
+10483,Leo,Candle,4,3.20,in transit
+10484,Sara,Photo frame,1,9.90,cancelled

@@ -11,3 +11,4 @@ expenses.json
 *.joblib
 *.pt
 ticket-photos/
+**/data/policy_search/

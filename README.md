@@ -24,6 +24,9 @@ Code for the DotNet Office bootcamp: 10 sections that build one real app, an AI 
 | sections/06-nlp/completed | The help desk that sorts its tickets, with a Text lab. Copy data/parcels from section 5 |
 | sections/06-nlp/starter | The same project with TODO lines to fill in. Copy data/parcels from section 5 |
 | sections/06-nlp/exercises | The practice notebook, and the text messages for the spam filter of assignment 3 |
+| sections/07-generative-ai-rag/completed | The help desk that knows the rules of the shop, with an AI lab and a Policies page. Copy data/parcels from section 5 |
+| sections/07-generative-ai-rag/starter | The same project with TODO lines to fill in. Copy data/parcels from section 5 |
+| sections/07-generative-ai-rag/exercises | The practice notebook, an old policy for the bug hunt, and the bike shop files for assignment 4 |
 
 The reply in the picture is an example. Your model will use its own words.
 
@@ -50,6 +53,12 @@ Section 6 teaches the app to read. This is the attention page of its Text lab:
 ![The attention page in section 6](sections/06-nlp/attention-page.png)
 
 It needs `shop.db`, `customer_model.joblib` and `photo_model.pt` from the data folder of section 5. Install `sections/06-nlp/completed/requirements-nlp.txt`, run `ticket_sorter.py`, `word_vectors.py` and `ticket_reader.py` once, and then `app.py`. The tickets were written for this course, so there are no private messages in this repo.
+
+Section 7 lets the app read the rules of the shop. Every draft shows its sources, and this page tests four ways to search:
+
+![The exam of the policy search in section 7](sections/07-generative-ai-rag/policy-exam-page.png)
+
+It needs six files from the data folder of section 6, the README of section 7 names them. Install `sections/07-generative-ai-rag/completed/requirements-rag.txt`, run `policy_search.py` and `better_search.py` once, and then `app.py`. The policies are made up, no real shop has these rules.
 
 ## Run the live app
 
@@ -78,7 +87,7 @@ Choose Gemini or Ollama in `.env` before you press **Write a draft**. The app op
 ## Good to know
 
 - The help desk customers, their orders and messages are made up. The sales data is real: Online Retail II by D. Chen, UCI Machine Learning Repository, CC BY 4.0.
-- Word vectors in section 6: GloVe by J. Pennington, R. Socher and C. Manning, PDDL. Language model: all-MiniLM-L6-v2, Apache 2.0. Text messages of assignment 3: SMS Spam Collection by T. Almeida and J. Hidalgo, UCI Machine Learning Repository, CC BY 4.0, changed: copies, messages for adults, phone numbers and addresses were removed.
+- Word vectors in section 6: GloVe by J. Pennington, R. Socher and C. Manning, PDDL. Language models: all-MiniLM-L6-v2 and, in section 7, ms-marco-MiniLM-L6-v2, both Apache 2.0. Text messages of assignment 3: SMS Spam Collection by T. Almeida and J. Hidalgo, UCI Machine Learning Repository, CC BY 4.0, changed: copies, messages for adults, phone numbers and addresses were removed.
 - `.env` holds your key. It is in `.gitignore` and must never be committed.
 - Tested on Python 3.12 and 3.14.
 

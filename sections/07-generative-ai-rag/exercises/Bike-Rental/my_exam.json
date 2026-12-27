@@ -1,0 +1,72 @@
+[
+ {
+  "question": "How old must I be for an e-bike?",
+  "proof": "For an electric bike, you have to be 18",
+  "facts": "18"
+ },
+ {
+  "question": "When do you close in January?",
+  "proof": "we close at 5 pm",
+  "facts": "5"
+ },
+ {
+  "question": "I want to cancel tomorrow's booking, is that free?",
+  "proof": "up to 24 hours before",
+  "facts": "24 hours|free|all your money"
+ },
+ {
+  "question": "What happens if I return the bike two hours late?",
+  "proof": "£5 for each hour",
+  "facts": "5|10"
+ },
+ {
+  "question": "Can I ride along the beach?",
+  "proof": "on the beach",
+  "facts": "\\b(no|not|cannot)\\b"
+ },
+ {
+  "question": "How much is a normal bike for a whole day?",
+  "proof": "£15 for one day",
+  "facts": "15"
+ },
+ {
+  "question": "Do you give students a better price?",
+  "proof": "Students get 10% off",
+  "facts": "10"
+ },
+ {
+  "question": "How far can I go with one charge?",
+  "proof": "about 80 kilometres",
+  "facts": "80"
+ },
+ {
+  "question": "We are nine friends. Is it cheaper?",
+  "proof": "Groups of 8 or more",
+  "facts": "20"
+ },
+ {
+  "question": "My tyre is flat on a Sunday. What does your help cost?",
+  "proof": "On Sundays, it costs £10",
+  "facts": "10"
+ },
+ {
+  "question": "Somebody stole my bike, but it was locked. What do I pay?",
+  "proof": "you only pay the deposit",
+  "facts": "deposit"
+ },
+ {
+  "question": "I lost the key. How much is it?",
+  "proof": "it costs £15",
+  "facts": "15"
+ },
+ {
+  "question": "Do you sell used bikes?",
+  "proof": "",
+  "facts": ""
+ },
+ {
+  "question": "Can I rent a boat?",
+  "proof": "",
+  "facts": ""
+ }
+]

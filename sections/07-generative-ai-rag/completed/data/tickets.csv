@@ -1,0 +1,361 @@
+set,topic,style,message
+learn,delivery,,Where is my order 10483?
+learn,delivery,,"My parcel should be here since Monday, but nothing came."
+learn,delivery,,When will order 10522 be delivered?
+learn,delivery,,The tracking page has not changed for six days.
+learn,delivery,,Can you tell me if my package is on its way?
+learn,delivery,,I ordered two weeks ago and I am still waiting for the delivery.
+learn,delivery,,"Hello, has my order been sent already?"
+learn,delivery,,"The courier says delivered, but there is no parcel at my door."
+learn,delivery,,How long does shipping to Ireland take?
+learn,delivery,,My delivery is late and I need it for a birthday on Saturday.
+learn,delivery,,"I got an email that order 10611 was shipped, but it never arrived."
+learn,delivery,,Is there a tracking number for my parcel?
+learn,delivery,,"Please check order 10498, it is already five days late."
+learn,delivery,,"The driver left my package with a neighbour, but which one?"
+learn,delivery,,Do you deliver on Saturdays?
+learn,delivery,,My order says shipped since last week. Where is it now?
+learn,delivery,,I am still waiting for my lamp. When does it arrive?
+learn,delivery,,The parcel seems to be stuck in Leipzig since Tuesday.
+learn,delivery,,What is the delivery time for order 10577?
+learn,delivery,,"Nobody rang the bell, and now the parcel is back at the depot."
+learn,delivery,,I need to know the delivery date for my candles.
+learn,delivery,,Did you send my order yet? I have not heard anything.
+learn,delivery,,It is the second time that the courier did not come.
+learn,delivery,,Order 10634 has not arrived. Can you look into it?
+learn,delivery,,Could the driver leave the parcel in the garage?
+learn,delivery,,"Shipping was supposed to take three days, now it is nine."
+learn,delivery,,Any news about my delivery? Order number 10702.
+learn,delivery,,The tracking link does not work.
+learn,delivery,,Why does the delivery take so long?
+learn,delivery,,"My package was sent to the wrong depot, says the courier."
+learn,delivery,,I will be on holiday next week. When does the parcel come?
+learn,delivery,,"Half of my order came, the second parcel is still missing."
+learn,delivery,,How much does express shipping cost?
+learn,delivery,,"Hi, is order 10555 already with the courier?"
+learn,delivery,,I waited at home all day and no delivery came.
+learn,delivery,,Please tell me when the clock will be shipped.
+learn,delivery,,"The parcel arrived in my city on Friday, but not at my house."
+learn,delivery,,Can I pick up the parcel at a shop near me?
+learn,delivery,,My tracking number shows nothing at all.
+learn,delivery,,Where is my package? I ordered it on the first of March.
+learn,damaged,,Order 10482 arrived with a broken cup.
+learn,damaged,,The plate has a big crack in the middle.
+learn,damaged,,My lamp came without the cable.
+learn,damaged,,Two of the six glasses were broken when I opened the box.
+learn,damaged,,The clock stopped working after one day.
+learn,damaged,,"You sent me the wrong colour, I ordered blue."
+learn,damaged,,The box was wet and the notebook inside is ruined.
+learn,damaged,,The handle of the mug fell off this morning.
+learn,damaged,,One candle is missing from the set.
+learn,damaged,,The teapot leaks. There is water everywhere on the table.
+learn,damaged,,I received a different item than the one I ordered.
+learn,damaged,,The mirror has scratches on the left side.
+learn,damaged,,"The toy is broken, the wheels do not turn."
+learn,damaged,,There is a hole in the bag that you sent me.
+learn,damaged,,The vase arrived in a hundred pieces.
+learn,damaged,,"The light does not switch on, I tried two bulbs."
+learn,damaged,,My order 10590 is damaged. The box looked terrible.
+learn,damaged,,The zip on the bag does not close.
+learn,damaged,,"Some parts are missing, I cannot build the shelf."
+learn,damaged,,The picture frame has no glass.
+learn,damaged,,"The cup has a chip on the edge, and it cuts."
+learn,damaged,,The umbrella broke the first time I opened it.
+learn,damaged,,"You sent three spoons, but I paid for six."
+learn,damaged,,The alarm clock makes a strange noise and then it stops.
+learn,damaged,,The bowl is cracked. I have added a photo.
+learn,damaged,,The paint comes off when I touch it.
+learn,damaged,,My new kettle does not heat the water.
+learn,damaged,,The lid does not fit on the jar.
+learn,damaged,,I found a dent in the metal box.
+learn,damaged,,The doll arrived with one arm missing.
+learn,damaged,,The colour is completely different from the picture.
+learn,damaged,,Order 10645: the wrong size was in the parcel.
+learn,damaged,,"The battery cover is broken, so the batteries fall out."
+learn,damaged,,The cushion has a big stain on it.
+learn,damaged,,"The radio is dead, no sound at all."
+learn,damaged,,The bottom of the basket is torn.
+learn,damaged,,The glass door of the cabinet is smashed.
+learn,damaged,,One leg of the table is shorter than the others.
+learn,damaged,,"The cake stand came in two parts, and it should be one."
+learn,damaged,,The timer is faulty. It always shows zero.
+learn,refund,,I want my money back for order 10482.
+learn,refund,,Can I return the clock? It is too loud.
+learn,refund,,How do I send something back?
+learn,refund,,"I returned the lamp two weeks ago, but I have no refund yet."
+learn,refund,,Please refund order 10533.
+learn,refund,,I do not like the colour. Can I give it back?
+learn,refund,,What is your return policy?
+learn,refund,,How many days do I have to return an item?
+learn,refund,,I sent the parcel back on Monday. When do I get my money?
+learn,refund,,"I need a return label, please."
+learn,refund,,"The jacket does not suit me, I would like to return it."
+learn,refund,,Do I have to pay for the return?
+learn,refund,,My refund is ten pounds too low.
+learn,refund,,I want to return two of the four plates.
+learn,refund,,Can I get a refund if the box is already open?
+learn,refund,,"You promised a refund last week, but nothing happened."
+learn,refund,,I bought the wrong size by mistake. Can I send it back?
+learn,refund,,Please tell me where to send the return.
+learn,refund,,I have changed my mind about the vase and want my money back.
+learn,refund,,Is it possible to return a gift without the receipt?
+learn,refund,,"The return parcel arrived at your shop, says the courier. What about my refund?"
+learn,refund,,I would like to exchange the mug for a bigger one.
+learn,refund,,"Can I return this in a shop, or only by post?"
+learn,refund,,"My mother already has this clock, so I want to give it back."
+learn,refund,,How long does a refund take?
+learn,refund,,I want to send back the whole order 10618.
+learn,refund,,Do you take back candles that were never used?
+learn,refund,,The refund went to an old account. What can I do?
+learn,refund,,I was told to send the bag back. Where is the label?
+learn,refund,,I am not happy with the quality and I want a refund.
+learn,refund,,Can you refund me in cash?
+learn,refund,,The return form does not open on my phone.
+learn,refund,,"I sent back three items, but you refunded only two."
+learn,refund,,Is it too late to return something from December?
+learn,refund,,Please send me my money back as soon as possible.
+learn,refund,,I do not need the lamp any more. How can I return it?
+learn,refund,,Can I exchange it for the green one?
+learn,refund,,My return was refused. Why?
+learn,refund,,"I would like a refund for the express shipping, it was late."
+learn,refund,,"Return for order 10689, reason: too small."
+learn,change,,Please change the delivery address of order 10501.
+learn,change,,I want to cancel my order.
+learn,change,,Can I add another cup to order 10566?
+learn,change,,I typed the wrong house number. Can you correct it?
+learn,change,,"Please cancel order 10492, I ordered it twice."
+learn,change,,Can you send my order to my office instead?
+learn,change,,I need to change the name on the parcel.
+learn,change,,Is it still possible to cancel? I ordered ten minutes ago.
+learn,change,,Please take the red bag out of my order.
+learn,change,,I would like to change the colour from red to blue before you send it.
+learn,change,,We are moving next week. Please update my address.
+learn,change,,Can I change the delivery day to Friday?
+learn,change,,I forgot to add the gift card to my order.
+learn,change,,"Please stop order 10677, I made a mistake."
+learn,change,,"I ordered three by accident, I only need one."
+learn,change,,Can you change my phone number for the courier?
+learn,change,,Please add a gift wrap to order 10539.
+learn,change,,I want to order the bigger size instead. Can you change that?
+learn,change,,"Cancel my order please, I found it somewhere else."
+learn,change,,"My postcode is wrong in the order, please fix it."
+learn,change,,Can you put both of my orders into one parcel?
+learn,change,,Please change the email address of my account.
+learn,change,,I entered my old address. Can you change it before it is sent?
+learn,change,,Could you remove one of the two clocks from order 10650?
+learn,change,,"I would like to cancel only the candles, not the rest."
+learn,change,,Please write a different message on the gift card.
+learn,change,,Can I still change my order?
+learn,change,,"Change the quantity from two to four, please."
+learn,change,,"My order should go to my sister, not to me. Can you change the address?"
+learn,change,,"Please cancel everything, order 10720."
+learn,change,,I need the invoice name changed to my company name.
+learn,change,,Can you hold my order until the end of the month?
+learn,change,,"I chose the wrong delivery option, please change it to express."
+learn,change,,Please update order 10588 with my new street name.
+learn,change,,I ordered the wrong lamp. Can we swap it before it goes out?
+learn,change,,"Do not send order 10544, I want to cancel it."
+learn,change,,I would like to split my order into two deliveries.
+learn,change,,"Please add my flat number, it is 12 B."
+learn,change,,Can you change the order from my account to my wife's account?
+learn,change,,I want to cancel the second item of my order.
+learn,payment,,I was charged twice for the same order.
+learn,payment,,"My card was declined, but the money is gone."
+learn,payment,,Can I pay with PayPal?
+learn,payment,,Please send me the invoice for order 10571.
+learn,payment,,The discount code does not work.
+learn,payment,,Why did you take 45 pounds from my account?
+learn,payment,,"I paid, but the order still says not paid."
+learn,payment,,Do you accept American Express?
+learn,payment,,The total on the invoice is wrong.
+learn,payment,,I need a receipt for my company.
+learn,payment,,Can I pay after the delivery?
+learn,payment,,"My gift card shows zero, but I never used it."
+learn,payment,,The payment page shows an error.
+learn,payment,,There is a payment to your shop on my card that I do not know.
+learn,payment,,How can I change my credit card in my account?
+learn,payment,,"The price was 12 pounds, but I paid 15."
+learn,payment,,I did not get the ten percent discount.
+learn,payment,,Is it safe to pay by card on your website?
+learn,payment,,Can I pay in three parts?
+learn,payment,,"Please send the bill again, I cannot find it."
+learn,payment,,My bank says that the payment failed.
+learn,payment,,"You charged me for shipping, but it should be free."
+learn,payment,,I need an invoice with my tax number.
+learn,payment,,"I used a voucher, but it was not counted."
+learn,payment,,Which payment methods do you offer?
+learn,payment,,I paid for order 10600 two times by mistake.
+learn,payment,,The invoice is in the wrong currency.
+learn,payment,,Do prices include tax?
+learn,payment,,"I cannot enter my card number, the field is locked."
+learn,payment,,When do you take the money from my card?
+learn,payment,,My payment is pending since yesterday.
+learn,payment,,I see two bookings for order 10638 on my bank account.
+learn,payment,,Can I use two discount codes together?
+learn,payment,,The checkout does not accept my card.
+learn,payment,,Please confirm that you received my bank transfer.
+learn,payment,,Why is there an extra fee on my bill?
+learn,payment,,I would like to pay by invoice.
+learn,payment,,My voucher has expired. Can you make it valid again?
+learn,payment,,The invoice for order 10655 has no date.
+learn,payment,,"Your website took the money, but I got no confirmation."
+learn,question,,How big is the blue clock?
+learn,question,,Is the teapot safe for the dishwasher?
+learn,question,,When will the red bag be back in stock?
+learn,question,,What is the plate made of?
+learn,question,,Does the lamp come with a bulb?
+learn,question,,Do you have this cup in green?
+learn,question,,How heavy is the cake stand?
+learn,question,,"Can children play with this toy, it says from three years?"
+learn,question,,Is the candle made of real wax?
+learn,question,,Which batteries does the clock need?
+learn,question,,Do you sell matching saucers for this cup?
+learn,question,,Is the notebook paper white or cream?
+learn,question,,How many pieces are in the tea set?
+learn,question,,Can I use the bowl in the microwave?
+learn,question,,Is this lamp also good for a garden?
+learn,question,,Do you have a shop in London?
+learn,question,,What are your opening hours?
+learn,question,,How long does the candle burn?
+learn,question,,Is there a bigger version of the basket?
+learn,question,,Do you have gifts for a wedding?
+learn,question,,Does the mug keep the tea hot?
+learn,question,,Can you print a name on the cup?
+learn,question,,Is the wood from Europe?
+learn,question,,What size is the picture frame inside?
+learn,question,,Do you sell this wallpaper in blue?
+learn,question,,Is the cushion cover washable?
+learn,question,,Which colour fits best with the green plates?
+learn,question,,Will you have the Christmas boxes again this year?
+learn,question,,How loud is the alarm of the clock?
+learn,question,,Are the glasses sold one by one or as a set?
+learn,question,,Does the umbrella fit into a small bag?
+learn,question,,Do you have a catalogue that you can send me?
+learn,question,,Is the paint on the toy safe for babies?
+learn,question,,What is the difference between the two teapots?
+learn,question,,Can the lamp hang on the wall?
+learn,question,,Do you offer discounts for schools?
+learn,question,,How much water fits into the vase?
+learn,question,,Is this bag strong enough for books?
+learn,question,,Do you also sell the lid without the jar?
+learn,question,,Which lamp is the brightest one?
+exam,delivery,plain,Where is order 10811? It should be here by now.
+exam,delivery,plain,My parcel has not arrived yet.
+exam,delivery,plain,Can you check the tracking of order 10834 for me?
+exam,delivery,plain,The courier did not come yesterday.
+exam,delivery,plain,When will you ship my order?
+exam,delivery,plain,I am waiting for my delivery since ten days.
+exam,delivery,plain,"The tracking says delivered, but I have no package."
+exam,delivery,plain,How long is the delivery time to France?
+exam,delivery,plain,"My order is late, please help."
+exam,delivery,plain,Is my parcel already on the way?
+exam,delivery,other,"Still sitting here with an empty table, and the party is tonight."
+exam,delivery,other,Day eleven. I look out of the window every morning.
+exam,delivery,other,Has the postman forgotten me?
+exam,delivery,other,"It left your warehouse ages ago, says your email, and then it vanished."
+exam,delivery,other,Will it get here before Christmas Eve?
+exam,delivery,other,Your van drove past my house twice and did not even stop.
+exam,delivery,other,I think somebody took it from the porch.
+exam,delivery,other,My gran turns eighty tomorrow and her present is somewhere in Belgium.
+exam,delivery,other,Any idea what is holding it up?
+exam,delivery,other,Do I have to stay in all afternoon for it?
+exam,damaged,plain,The cup is broken.
+exam,damaged,plain,Order 10846 came with a crack in the bowl.
+exam,damaged,plain,The lamp does not work.
+exam,damaged,plain,You sent me the wrong item.
+exam,damaged,plain,One glass is missing from the box.
+exam,damaged,plain,The clock arrived damaged.
+exam,damaged,plain,The handle is broken and the lid does not fit.
+exam,damaged,plain,There are scratches on the new mirror.
+exam,damaged,plain,Three plates in order 10859 were broken.
+exam,damaged,plain,The kettle stopped working yesterday.
+exam,damaged,other,I opened it and shards fell onto my carpet.
+exam,damaged,other,It ticks for a minute and then gives up.
+exam,damaged,other,My tea ends up on the table instead of in my mouth.
+exam,damaged,other,This looks like somebody sat on it.
+exam,damaged,other,I asked for a rabbit and got a frog.
+exam,damaged,other,It smells burnt when I plug it in.
+exam,damaged,other,Only one shoe was inside.
+exam,damaged,other,The poor thing did not survive the trip.
+exam,damaged,other,It wobbles so much that I am afraid to put anything on it.
+exam,damaged,other,The screws are for a completely different shelf.
+exam,refund,plain,I would like to return order 10872.
+exam,refund,plain,How can I get my money back?
+exam,refund,plain,Please send me a return label.
+exam,refund,plain,When do I get the refund for my lamp?
+exam,refund,plain,I want to give the clock back.
+exam,refund,plain,Can I exchange the bag for another one?
+exam,refund,plain,Is the return free?
+exam,refund,plain,"I sent the plates back, but there is no refund."
+exam,refund,plain,I do not like the vase and want to return it.
+exam,refund,plain,What is the last day to return a gift?
+exam,refund,other,"It is lovely, but it simply does not go with my kitchen. What now?"
+exam,refund,other,"My husband hates it, so it has to go."
+exam,refund,other,"Take it away again, please, I have no use for it."
+exam,refund,other,"Three weeks since you got it back, and my account is still empty."
+exam,refund,other,Turns out we already own two of these.
+exam,refund,other,"It was meant for my niece, but she has grown out of it."
+exam,refund,other,Do I need the original packaging if I no longer want it?
+exam,refund,other,I feel I paid for something that is not what you promised. I want to be reimbursed.
+exam,refund,other,Would you swap it for the taller one?
+exam,refund,other,Who covers the postage if it goes back to you?
+exam,change,plain,Please cancel my order 10885.
+exam,change,plain,Can you change the address of my order?
+exam,change,plain,I want to add a plate to my order.
+exam,change,plain,"I ordered the wrong size, please change it before you send it."
+exam,change,plain,Please remove one cup from order 10893.
+exam,change,plain,"My street name is wrong, can you correct it?"
+exam,change,plain,Can I still cancel?
+exam,change,plain,"Please change the colour to green, it is not shipped yet."
+exam,change,plain,"Send it to my office instead of my home, please."
+exam,change,plain,"I ordered two by mistake, please make it one."
+exam,change,other,"Oops, wrong flat number. It is 4, not 14."
+exam,change,other,"Forget it, I have found one in my attic."
+exam,change,other,Make that five instead of three.
+exam,change,other,"I clicked too fast, please do not pack it yet."
+exam,change,other,Could it go straight to my daughter in Leeds?
+exam,change,other,"Actually, blue would be nicer, if it is not packed yet."
+exam,change,other,"We moved last weekend, and I only noticed after I pressed buy."
+exam,change,other,"Please put a little card in with it that says well done, Sam."
+exam,change,other,"Leave out the candle, keep the rest."
+exam,change,other,"On second thought, I will take the large one before you post it."
+exam,payment,plain,I was charged two times for order 10907.
+exam,payment,plain,I need the invoice for my order.
+exam,payment,plain,My discount code is not accepted.
+exam,payment,plain,Can I pay with a credit card?
+exam,payment,plain,"The payment failed, but the money is gone."
+exam,payment,plain,Please send me a receipt.
+exam,payment,plain,The total of my bill is too high.
+exam,payment,plain,My gift card does not work at the checkout.
+exam,payment,plain,Which cards do you accept?
+exam,payment,plain,You took the money twice from my account.
+exam,payment,other,My bank statement shows you twice.
+exam,payment,other,My accountant needs a piece of paper for this.
+exam,payment,other,It keeps telling me that something went wrong at the last step.
+exam,payment,other,Do you take cash?
+exam,payment,other,"Ten percent off, said your newsletter. I do not see it anywhere."
+exam,payment,other,I do not recognise this amount on my statement.
+exam,payment,other,Why do I owe you more than the website said?
+exam,payment,other,Can I settle it at the end of the month?
+exam,payment,other,Is VAT already in there?
+exam,payment,other,"I typed in the sixteen digits, and the page just freezes."
+exam,question,plain,Is this cup safe for the dishwasher?
+exam,question,plain,How big is the lamp?
+exam,question,plain,Do you have the bag in black?
+exam,question,plain,What is the vase made of?
+exam,question,plain,When will the green clock be in stock again?
+exam,question,plain,How many glasses are in one set?
+exam,question,plain,Does the toy need batteries?
+exam,question,plain,Can I put the plate in the microwave?
+exam,question,plain,Do you have a bigger basket?
+exam,question,plain,Is the candle made of wax?
+exam,question,other,Would a four year old enjoy this?
+exam,question,other,Could I leave it outside in the rain?
+exam,question,other,Will it hold a bottle of wine?
+exam,question,other,Does it come in anything other than pink?
+exam,question,other,I am looking for something for a couple who has everything.
+exam,question,other,Is it more of a cream or a real white?
+exam,question,other,Can you tell me if two of these fit side by side on a 60 centimetre shelf?
+exam,question,other,Does it wake up the whole house?
+exam,question,other,Are you open on Sundays?
+exam,question,other,Is it vegan?
