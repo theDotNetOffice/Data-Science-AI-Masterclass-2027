@@ -1,0 +1,60 @@
+# Runs the check of lecture 9.3 for the project in this repository, on three kinds of computers.
+name: Section 9
+on:
+  push:
+    paths: ["sections/09-production/completed/**", ".github/workflows/section-09.yml"]
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: sections/09-production/completed
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.12", "3.14"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: sections/09-production/completed/requirements*.txt
+      - run: pip install -r requirements-test.txt
+      - run: python -m pytest
+      - run: python pipeline.py
+      - run: python watch.py --play
+
+  mlflow-on-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-work.txt
+      - name: Start MLflow, run the fifteen experiments
+        shell: bash
+        run: |
+          python start_mlflow.py > mlflow.log 2>&1 &
+          for second in $(seq 90); do curl --fail --silent localhost:5000/health && break; sleep 1; done
+          PYTHONUTF8=1 python find_best_sorter.py; cat mlflow.log | tail -5
+
+  box:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: docker build --tag help-desk .
+      - run: docker images help-desk
+      - name: Does the box answer, with only 512 MB of memory?
+        run: |
+          docker run --detach --name desk --memory 512m --publish 8000:8000 --env STAFF_PASSWORD=test help-desk
+          for second in $(seq 60); do curl --fail --silent localhost:8000/health && exit 0; sleep 1; done
+          docker logs desk; exit 1

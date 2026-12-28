@@ -1,0 +1,27 @@
+# Lecture 9.3: everything starts with one command.
+#   docker compose up --build                       the help desk
+#   docker compose --profile tracking up --build    the help desk and MLflow
+services:
+  desk:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      AI_PROVIDER: ${AI_PROVIDER:-ollama}
+      OLLAMA_URL: http://host.docker.internal:11434  # Ollama stays outside of the box, on your own computer
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen3.5:4b}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      STAFF_PASSWORD: ${STAFF_PASSWORD:?Please write a STAFF_PASSWORD into your .env file}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: ["desk-data:/desk/live"]  # the tickets live outside of the box, so a new box finds them again
+    restart: unless-stopped
+
+  mlflow:
+    profiles: [tracking]
+    image: python:3.12-slim
+    command: sh -c "pip install --quiet mlflow==3.19.0 && mlflow server --host 0.0.0.0 --workers 1 --backend-store-uri sqlite:////data/mlflow.db"
+    ports: ["5000:5000"]
+    volumes: ["mlflow-data:/data"]
+
+volumes:
+  desk-data:
+  mlflow-data:

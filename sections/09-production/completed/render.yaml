@@ -1,0 +1,17 @@
+# Lecture 9.4: the same box on Render. Their free plan has 512 MB of memory, and the app sleeps after 15 minutes without a visitor.
+services:
+  - type: web
+    name: help-desk
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass  # a new version only goes online if all tests on GitHub are green
+    envVars:
+      - key: AI_PROVIDER
+        value: none  # strangers cannot spend your tokens. A person writes the answers
+      - key: STAFF_PASSWORD
+        generateValue: true  # Render makes a long password. You find it on the page Environment
+      - key: KEEP_HOURS
+        value: 24
+      - key: BEHIND_PROXY
+        value: "*"
