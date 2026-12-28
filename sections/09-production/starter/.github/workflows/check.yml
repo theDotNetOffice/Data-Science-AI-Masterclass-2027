@@ -1,0 +1,32 @@
+# Lecture 9.3: GitHub runs this after every change. Red means: this version does not go online.
+name: Check the help desk
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-test.txt
+      - run: python -m pytest        # do all parts still work?
+      - run: python pipeline.py      # is the new model as good as the old one?
+
+  box:
+    needs: test  # only if the tests are green
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: docker build --tag help-desk .
+      - name: Does the box answer, with only 512 MB of memory?
+        run: |
+          docker run --detach --name desk --memory 512m --publish 8000:8000 --env STAFF_PASSWORD=test help-desk
+          for second in $(seq 60); do curl --fail --silent localhost:8000/health && exit 0; sleep 1; done
+          docker logs desk; exit 1

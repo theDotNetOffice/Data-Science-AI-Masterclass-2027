@@ -30,6 +30,9 @@ Code for the DotNet Office bootcamp: 10 sections that build one real app, an AI 
 | sections/08-agentic-ai/completed | The help desk with a team of agents, safety walls and an Approvals page. Copy data/parcels from section 5 |
 | sections/08-agentic-ai/starter | The same project with TODO lines to fill in. Copy data/parcels from section 5 |
 | sections/08-agentic-ai/exercises | The practice notebook |
+| sections/09-production/completed | The finished help desk: a page for customers, a page for the staff, Docker, tests and a drift watch |
+| sections/09-production/starter | The same project with TODO lines to fill in. Copy models and data/exam from the completed project |
+| sections/09-production/exercises | The practice notebook, and a broken deployment to repair |
 
 The reply in the picture is an example. Your model will use its own words.
 
@@ -101,3 +104,9 @@ Choose Gemini or Ollama in `.env` before you press **Write a draft**. The app op
 - Tested on Python 3.12 and 3.14.
 
 © DotNet Office. All rights reserved.
+
+Section 9 is the finished product. It runs without PyTorch, needs about 340 MB of memory, and starts in a few seconds. This is the page for customers:
+
+![The page for customers in section 9](sections/09-production/customer-page.png)
+
+Install `sections/09-production/completed/requirements-work.txt`, copy `.env.example` to `.env`, and run `app.py`. Or start it in a box with `docker compose up --build`. The workflow in `.github/workflows/section-09.yml` tests every change on Linux, Windows and macOS.

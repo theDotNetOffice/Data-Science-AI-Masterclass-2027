@@ -1,0 +1,2 @@
+# These files have a fingerprint. Git must not change a single letter in them
+models/** -text

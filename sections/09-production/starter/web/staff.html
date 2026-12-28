@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help desk: staff</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="logo">?</span> Help desk</div>
+    <nav id="menu" hidden><button data-page="inbox" class="active">Tickets</button><button data-page="watch">Watch</button></nav>
+    <span class="right" id="model"></span>
+  </header>
+
+  <form id="login" class="panel login">
+    <h1>For our staff</h1>
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password" required>
+    <button class="primary">Log in</button>
+    <p id="login-error" class="error" role="alert"></p>
+  </form>
+
+  <main id="inbox" class="desk two" hidden>
+    <section><h1>Tickets</h1><p class="hint">The newest ticket is on top.</p><div id="tickets"></div></section>
+    <section id="ticket" class="panel" hidden>
+      <div class="row"><h1 id="title"></h1><span id="status" class="sign"></span></div>
+      <img id="photo" class="photo" alt="The photo of the customer" hidden>
+      <p id="message"></p>
+      <div class="facts">
+        <span>Topic <b id="topic"></b></span><span>Read by <b id="decided"></b></span><span id="damage" hidden>Photo <b id="damaged"></b></span>
+        <label style="margin: 0; font-weight: 400">Wrong topic? <select id="right-topic"><option value="">choose the right one</option></select></label>
+      </div>
+      <div class="actions"><button id="start" class="primary">Start the team</button></div>
+      <div id="steps" class="steps" aria-live="polite"></div>
+      <div id="money" class="money" hidden>
+        <b id="wish"></b><p id="reason"></p>
+        <div class="actions"><button id="yes" class="primary">Yes, do it</button><button id="no">No</button></div>
+      </div>
+      <p id="bill" class="hint" style="margin-top: 14px"></p>
+      <form id="reply-form">
+        <label for="reply">Our answer</label>
+        <textarea id="reply" rows="4" maxlength="2000" required></textarea>
+        <div class="actions"><button>Send this answer</button></div>
+      </form>
+      <p id="error" class="error" role="alert"></p>
+    </section>
+  </main>
+
+  <main id="watch" class="desk" hidden>
+    <div class="row">
+      <div><h1>Is everything still fine?</h1><p class="hint" style="margin: 2px 0 0">We look at the words, at the readers, and at the agents.</p></div>
+      <div class="actions" style="margin: 0"><button id="our-days">Our desk</button><button id="practice">Eight practice weeks</button></div>
+    </div>
+    <div id="alarm" class="alarm"></div>
+    <div class="charts">
+      <div class="panel"><h2>New words</h2><div id="chart-unknown"></div></div>
+      <div class="panel"><h2>Goes to a person</h2><div id="chart-person"></div></div>
+      <div class="panel"><h2>Right topics</h2><div id="chart-right"></div></div>
+    </div>
+    <h2 style="margin-top: 28px">The agents</h2>
+    <div id="agents" class="tiles"></div>
+  </main>
+  <script src="/staff.js"></script>
+</body>
+</html>

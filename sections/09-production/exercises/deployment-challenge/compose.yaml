@@ -1,0 +1,4 @@
+services:
+  desk:
+    build: .
+    ports: ["8080:80"]
