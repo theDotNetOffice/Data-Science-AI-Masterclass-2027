@@ -1,0 +1,33 @@
+{
+  "name": "The name of your business",
+  "hello": "Hello! What can we do for you?",
+  "footer": "An AI reads your message first. It can make mistakes, and a person decides about everything important.",
+  "found": "I found your booking",
+  "record": "{item}, {status}",
+  "number_words": [
+    "booking",
+    "number"
+  ],
+  "photos": false,
+  "team": false,
+  "transformer": false,
+  "comes_first": null,
+  "topics": {
+    "opening": {
+      "says": "our opening hours"
+    },
+    "booking": {
+      "says": "a booking",
+      "first_rule": "How to book"
+    },
+    "prices": {
+      "says": "our prices"
+    }
+  },
+  "examples": [
+    {
+      "customer": "Nora",
+      "message": "Are you open on Sunday?"
+    }
+  ]
+}

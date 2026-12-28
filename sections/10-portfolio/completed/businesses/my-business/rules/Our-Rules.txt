@@ -1,0 +1,7 @@
+The name of your business: our rules
+
+## Opening hours
+Write your first rule here, in two to five short sentences. One rule, one idea. Use the words that your customers use.
+
+## How to book
+Every rule starts with two hash signs and a heading. The desk shows the heading, the text and the name of this file.

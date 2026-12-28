@@ -1,0 +1,73 @@
+{
+  "version": "2026-12-28",
+  "learned_from": "240 tickets, 600 parcel photos, our shop policies",
+  "exam": {
+    "full": {
+      "fast reader": 68.3,
+      "readers together": 82.5,
+      "search, first place": 86.7,
+      "search, top three": 95.6,
+      "photos": 89.5,
+      "tricks found": 90.0
+    },
+    "small": {
+      "fast reader": 68.3,
+      "readers together": 82.5,
+      "search, first place": 84.4,
+      "search, top three": 91.1,
+      "photos": 89.5,
+      "tricks found": 85.0
+    }
+  },
+  "files": {
+    "arrows-tokens.json": {
+      "megabytes": 0.7,
+      "sha256": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+    },
+    "full/arrows.onnx": {
+      "megabytes": 91.0,
+      "sha256": "c219ee0dc027c4c725e64ba70cf0b9c818797cb3170e373048bf912e800e202e"
+    },
+    "full/judge.onnx": {
+      "megabytes": 91.7,
+      "sha256": "660c716a2f1847f79be230065de827f6dac61fe3a6922663a5b0633854b2f2b0"
+    },
+    "full/reader.onnx": {
+      "megabytes": 91.0,
+      "sha256": "f350a51aa422b3930dd2a626c045e83f7a4311bb873b015f67c81d9d81f02732"
+    },
+    "judge-tokens.json": {
+      "megabytes": 0.7,
+      "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    },
+    "photo.onnx": {
+      "megabytes": 4.0,
+      "sha256": "0d10ee93b1cc9a6e68f4572856f72de35541a45dbd302539bf16370f578dc102"
+    },
+    "pieces.json": {
+      "megabytes": 0.0,
+      "sha256": "07495fed21fcd0024979977e7a9a0ceffffd44e93da80ae531b41248c97271a2"
+    },
+    "small/arrows.onnx": {
+      "megabytes": 23.3,
+      "sha256": "d66c91b1b5b38808bf71f60069df6db39771eccc769098ad82ec060bcaaa8c8e"
+    },
+    "small/judge.onnx": {
+      "megabytes": 23.5,
+      "sha256": "29d235fa4ff824d42b2f200c25e1dbdd547bcdc222c09a8555b362b2bb696d06"
+    },
+    "small/reader.onnx": {
+      "megabytes": 23.3,
+      "sha256": "3cb4e562d77bc02414a20f8ff09bc6b61dc77a13764e3f36a1761331762299b3"
+    },
+    "sorter.json": {
+      "megabytes": 0.2,
+      "sha256": "4f5b1746c834ebc7258b2c311b389fdeed6b6f3510037421576926bed8e3ac84"
+    },
+    "watchdog.json": {
+      "megabytes": 0.0,
+      "sha256": "437080d8efc426f23fde9b29d0d7058831021dba94457a22e5cb5fc57f8c3396"
+    }
+  },
+  "sorter": "words and pairs, alpha 0.3, from tickets.csv"
+}

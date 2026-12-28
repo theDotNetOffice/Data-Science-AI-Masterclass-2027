@@ -1,0 +1,47 @@
+{
+  "name": "Riverside College",
+  "hello": "Hello! Do you have a question about your application, your papers, the fees or a room? Please write it here.",
+  "footer": "An AI reads your message first. It can make mistakes, and a person decides about every application.",
+  "found": "I found your application",
+  "record": "{item}, {status}",
+  "number_words": [
+    "application",
+    "number"
+  ],
+  "photos": false,
+  "team": false,
+  "transformer": false,
+  "comes_first": null,
+  "topics": {
+    "applying": {
+      "says": "applying to our college"
+    },
+    "fees": {
+      "says": "the fees"
+    },
+    "papers": {
+      "says": "your papers"
+    },
+    "rooms": {
+      "says": "living here"
+    },
+    "status": {
+      "says": "where your application is",
+      "first_rule": "Where your application is"
+    }
+  },
+  "examples": [
+    {
+      "customer": "Priya",
+      "message": "Where is my application 20417? I sent it three weeks ago."
+    },
+    {
+      "customer": "Daniel",
+      "message": "I can't pay the fees at once. Is there any help?"
+    },
+    {
+      "customer": "Aisha",
+      "message": "My certificate is not ready yet. Can I send it later?"
+    }
+  ]
+}

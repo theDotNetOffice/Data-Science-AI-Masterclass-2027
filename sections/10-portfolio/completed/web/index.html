@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help desk</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="logo">?</span> <span id="name"></span></div>
+    <span class="right">A practice shop from a course. Please do not write real personal data.</span>
+  </header>
+  <main class="shop">
+    <section class="panel">
+      <h1>How can we help?</h1>
+      <form id="form">
+        <label for="customer">Your name</label>
+        <input id="customer" maxlength="60" required>
+        <label for="message">Your message</label>
+        <textarea id="message" rows="5" maxlength="1000" required></textarea>
+        <div id="photo-part">
+          <label for="photo">A photo, if you have one</label>
+          <input id="photo" type="file" accept="image/*">
+        </div>
+        <button class="primary">Send</button>
+        <p id="error" class="error" role="alert"></p>
+      </form>
+      <p class="hint" style="margin-top: 20px">Or try one of our customers:</p>
+      <div id="examples" class="examples"></div>
+    </section>
+    <section id="chat" class="chat" aria-live="polite">
+      <div class="bubble"><p id="hello"></p></div>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+  <script src="/chat.js"></script>
+</body>
+</html>

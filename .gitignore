@@ -12,3 +12,4 @@ expenses.json
 *.pt
 ticket-photos/
 **/data/policy_search/
+help-desk-*/

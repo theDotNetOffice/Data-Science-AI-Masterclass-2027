@@ -1,0 +1,13 @@
+# Only what the finished help desk needs while it is running. No PyTorch, no scikit-learn, no pandas
+fastapi==0.168.4
+uvicorn==0.58.0
+python-dotenv==1.2.4
+numpy==2.5.5
+pillow==13.0.0
+onnxruntime==1.32.0
+tokenizers==0.23.3
+rank-bm25==0.2.2
+nltk==3.10.4
+langgraph==1.3.6
+langgraph-checkpoint-sqlite==3.2.0
+google-genai==3.12.0

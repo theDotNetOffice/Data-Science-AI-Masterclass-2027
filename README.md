@@ -33,6 +33,8 @@ Code for the DotNet Office bootcamp: 10 sections that build one real app, an AI 
 | sections/09-production/completed | The finished help desk: a page for customers, a page for the staff, Docker, tests and a drift watch |
 | sections/09-production/starter | The same project with TODO lines to fill in. Copy models and data/exam from the completed project |
 | sections/09-production/exercises | The practice notebook, and a broken deployment to repair |
+| sections/10-portfolio/completed | The final app, a second desk for a college, and new_desk.py, which builds a desk for your own business |
+| sections/10-portfolio/capstone-template | A README and a plan for a demo video |
 
 The reply in the picture is an example. Your model will use its own words.
 
@@ -110,3 +112,5 @@ Section 9 is the finished product. It runs without PyTorch, needs about 340 MB o
 ![The page for customers in section 9](sections/09-production/customer-page.png)
 
 Install `sections/09-production/completed/requirements-work.txt`, copy `.env.example` to `.env`, and run `app.py`. Or start it in a box with `docker compose up --build`. The workflow in `.github/workflows/section-09.yml` tests every change on Linux, Windows and macOS.
+
+Section 10 turns the app into a desk for another business: write a few files, and run `python new_desk.py businesses/college` in `sections/10-portfolio/completed`. The college is made up.
