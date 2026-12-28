@@ -6,6 +6,8 @@ import re
 from functools import lru_cache
 
 import numpy as np
+
+os.environ.setdefault("ORT_DISABLE_TELEMETRY", "1")  # onnxruntime sends no statistics to anybody
 import onnxruntime
 from PIL import Image, ImageOps
 from tokenizers import Tokenizer
