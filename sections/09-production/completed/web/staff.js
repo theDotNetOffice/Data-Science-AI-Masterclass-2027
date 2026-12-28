@@ -104,9 +104,10 @@ function showTicket(ticket, canThink) {
   find("steps").replaceChildren(...(run?.events || []).map(stepCard).filter(Boolean));
   find("money").hidden = run?.status !== "waiting";
   if (run?.status === "waiting") {
+    const pieces = run.wish.pieces === 1 ? "1 piece" : `${run.wish.pieces} pieces`;
     find("wish").textContent = run.wish.action === "pay_back"
-      ? `Pay back £${run.amount.toFixed(2)} for ${run.wish.pieces} x, order ${run.wish.order_id}?`
-      : `Send ${run.wish.pieces} new, order ${run.wish.order_id}, free of charge?`;
+      ? `Pay back £${run.amount.toFixed(2)} for ${pieces}, order ${run.wish.order_id}?`
+      : `Send ${pieces} again, order ${run.wish.order_id}, free of charge?`;
     find("reason").textContent = run.events.findLast((event) => event.kind === "decision")?.reason || "";
   }
   find("bill").textContent = run?.written ? `${run.read.toLocaleString("en")} tokens read, ${run.written} written, ${Math.round(run.seconds)} seconds` : "";
@@ -157,10 +158,10 @@ function drawBars(place, periods, name, limit, isBad, highest = 1) {
   const bars = makeBox("div", "bars");
   const names = makeBox("div", "names");
   for (const period of periods) {
-    const column = makeBox("span", "", percent(period[name]));
+    const column = makeBox("span", "");
     const bar = makeBox("i", period[name] !== null && isBad(period[name]) ? "bad" : "");
     bar.style.height = `${(period[name] ?? 0) * 85 / highest}%`;
-    column.append(bar);
+    column.append(makeBox("b", "", percent(period[name])), bar);
     bars.append(column);
     names.append(makeBox("span", "", period.name.replace("Week ", "week ")));
   }
