@@ -6,6 +6,7 @@ It takes the models from your folder section-08, tests them again, and writes th
 """
 import hashlib
 import json
+import logging as python_logging
 import subprocess
 import sys
 from datetime import date
@@ -36,6 +37,7 @@ from ticket_sorter import SORTER_FILE
 
 logging.set_verbosity_error()
 warnings.filterwarnings("ignore")
+python_logging.getLogger().setLevel(python_logging.ERROR)  # only show real problems
 
 
 # ---------- 1. The text models: from PyTorch to ONNX ----------

@@ -96,10 +96,10 @@ def test_card_numbers_are_hidden(desk):
 
 # ---------- The page for the staff ----------
 
-@pytest.mark.parametrize("address", ["/api/staff/tickets", "/api/staff/watch"])
-def test_the_staff_page_needs_the_password(desk, address):
-    assert desk.get(address).status_code == 401
-    assert desk.get(address, headers={"Authorization": "Bearer wrong"}).status_code == 401
+def test_the_staff_page_needs_the_password(desk):
+    for address in ("/api/staff/tickets", "/api/staff/watch"):
+        assert desk.get(address).status_code == 401
+        assert desk.get(address, headers={"Authorization": "Bearer wrong"}).status_code == 401
 
 
 def test_a_person_can_answer(desk):

@@ -54,7 +54,7 @@ Docker Desktop is optional. On Windows, it wants 8 GB of memory. Everything else
 - `find_best_sorter.py`: words and pairs win with 79.2% in the small exams and 68.3% in the real exam
 - `pipeline.py` with the spoiled file: 17.5%, and STOP
 - `pipeline.py`: 68.3% now, 65.8% before
-- `python -m pytest`: 16 passed (one of the fifteen tests runs two times)
+- `python -m pytest`: 15 passed
 - `watch.py --play`: ok in weeks 1 to 4, ALARM from week 5
 - `try_new_tickets.py`: 30%, 30% and 67%
 
