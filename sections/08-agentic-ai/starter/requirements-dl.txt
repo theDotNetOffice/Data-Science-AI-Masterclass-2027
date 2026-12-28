@@ -1,0 +1,3 @@
+# Two new packages for Section 5
+torch==2.16.0
+torchvision==0.29.2

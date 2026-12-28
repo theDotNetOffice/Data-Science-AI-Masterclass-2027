@@ -27,6 +27,9 @@ Code for the DotNet Office bootcamp: 10 sections that build one real app, an AI 
 | sections/07-generative-ai-rag/completed | The help desk that knows the rules of the shop, with an AI lab and a Policies page. Copy data/parcels from section 5 |
 | sections/07-generative-ai-rag/starter | The same project with TODO lines to fill in. Copy data/parcels from section 5 |
 | sections/07-generative-ai-rag/exercises | The practice notebook, an old policy for the bug hunt, and the bike shop files for assignment 4 |
+| sections/08-agentic-ai/completed | The help desk with a team of agents, safety walls and an Approvals page. Copy data/parcels from section 5 |
+| sections/08-agentic-ai/starter | The same project with TODO lines to fill in. Copy data/parcels from section 5 |
+| sections/08-agentic-ai/exercises | The practice notebook |
 
 The reply in the picture is an example. Your model will use its own words.
 
@@ -59,6 +62,12 @@ Section 7 lets the app read the rules of the shop. Every draft shows its sources
 ![The exam of the policy search in section 7](sections/07-generative-ai-rag/policy-exam-page.png)
 
 It needs six files from the data folder of section 6, the README of section 7 names them. Install `sections/07-generative-ai-rag/completed/requirements-rag.txt`, run `policy_search.py` and `better_search.py` once, and then `app.py`. The policies are made up, no real shop has these rules.
+
+In section 8, agents use tools, and a person decides about money. This page shows the exam with twenty complaints:
+
+![The exam of the agents in section 8](sections/08-agentic-ai/agents-exam-page.png)
+
+It needs the data files of section 7, the README of section 8 names them. Install `sections/08-agentic-ai/completed/requirements-agents.txt`, start `parcel_service.py` in a second terminal, run `agent.py`, `agent_graph.py`, `team.py` and `safety.py`, and then `app.py`. The orders and the customers are made up.
 
 ## Run the live app
 

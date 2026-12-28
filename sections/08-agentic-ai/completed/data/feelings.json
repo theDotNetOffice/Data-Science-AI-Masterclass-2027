@@ -1,0 +1,14 @@
+[
+ {"message": "Great, another broken cup. Thank you so much!", "feeling": "upset"},
+ {"message": "Fantastic service. Only four weeks for one small box.", "feeling": "upset"},
+ {"message": "Has the postman forgotten me?", "feeling": "upset"},
+ {"message": "How nice, a teapot without a lid. Very modern.", "feeling": "upset"},
+ {"message": "I paid two times and nobody answers my emails.", "feeling": "upset"},
+ {"message": "This was a present for my mother. Now she got nothing on her birthday.", "feeling": "upset"},
+ {"message": "Do you also sell this clock in green?", "feeling": "calm"},
+ {"message": "Please change the address of order 10483 to 5 Park Road.", "feeling": "calm"},
+ {"message": "How long does a parcel to Spain take?", "feeling": "calm"},
+ {"message": "I would like to exchange the blue bag for a red one.", "feeling": "calm"},
+ {"message": "The candles smell wonderful! Can I order ten more?", "feeling": "happy"},
+ {"message": "My daughter loves the lunch box. It was the best present of the day.", "feeling": "happy"}
+]

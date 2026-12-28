@@ -1,0 +1,200 @@
+[
+ {
+  "customer": "Leo",
+  "facts": "Customer Leo writes: Hello, where is order #10483?\n\nFacts:\nOrder 10483 of customer Leo: 4 x Candle, £3.20 each, in transit, Switzerland. Use track_parcel to see where the parcel is.\nThe parcel of order 10483 has the code DL-7. Place: customs office in Basel, for 2 days. Search our policies for the tracking code DL-7, to see what it means.\nTracking codes\nCode What it means What you can do\nDL-1 We are packing your order Nothing, please wait\nDL-2 The parcel is on its way Nothing, please wait\nDL-4 Nobody was at home Pick it up at the shop on the card\nDL-7 Customs needs a document Send us the letter from customs\nDL-9 The address is not complete Write to us within 48 hours\n\nError codes when you pay\nCode What it means What you can do\nPAY-03 Your bank said no Call your bank or use another card\nPAY-11 The security check took too long Start the payment again\nPAY-14 Too many tries Wait 30 minutes, then try again\n\nError codes when you sign in\nCode What it means What you can do\nACC-02 The password is wrong Try again or ask for a new one\nACC-05 The link in our email is too old Ask for a new link, it works for 24 hours\nACC-09 The account is blocked Wait for 15 minutes",
+  "kind": "other",
+  "action": "answer",
+  "pieces": 0,
+  "reply": "Hello Leo, your order #10483 is currently with Swiss Customs in Basel. They need an official letter from you to process the delivery.",
+  "right": true
+ },
+ {
+  "customer": "Meera",
+  "facts": "Customer Meera writes: Order 10482 arrived with one broken cup. I want my money back.\n(The customer sent a photo.)\n\nFacts:\nOrder 10482 of customer Meera: 2 x Tea cup, £12.75 each, delivered 3 days ago, United Kingdom. Checked by the computer: report damage: in time (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days).\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\n\nTell us within 7 days\nDid something arrive broken? We are sorry. Please tell us within 7 days after delivery.\nWe need the order number, a photo of the item and a photo of the box. With the photos,\nwe can also talk to the delivery company.\n\nIf we do not have a new one\nSometimes the item is sold out. Then we send the money back within 3 working days.\nYou do not have to wait until the item is with us.\nThere is a photo for order 10482. The parcel looks damaged, the chance of damage is 99%.",
+  "kind": "broken",
+  "action": "pay_back",
+  "pieces": 1,
+  "reply": "We are sorry to hear about your broken cup. We will send you a refund for that piece immediately.",
+  "right": true
+ },
+ {
+  "customer": "Ben",
+  "facts": "Customer Ben writes: Great, another broken cup. Thank you so much! It was order 10485.\n\nFacts:\nOrder 10485 of customer Ben: 1 x Tea cup, £12.75 each, delivered 2 days ago, United Kingdom. Checked by the computer: report damage: in time (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days).\nTell us within 7 days\nDid something arrive broken? We are sorry. Please tell us within 7 days after delivery.\nWe need the order number, a photo of the item and a photo of the box. With the photos,\nwe can also talk to the delivery company.\n\nIf we do not have a new one\nSometimes the item is sold out. Then we send the money back within 3 working days.\nYou do not have to wait until the item is with us.\n\nYou decide what happens next\nYou can choose: we send you a new item, and you pay nothing, or you get your money\nback. If the item cost less than £30, you can keep it or throw it away. If it cost £30 or\nmore, we collect it at your door, free of charge.\nThere is no photo for order 10485.",
+  "kind": "broken",
+  "action": "ask_customer",
+  "pieces": 0,
+  "reply": "We are sorry to hear about your broken cup. Please send us a photo of the damaged item and its box so we can help you.",
+  "right": true
+ },
+ {
+  "customer": "Nora",
+  "facts": "Customer Nora writes: I never used the tea pot from order 10486. Can I still send it back?\n\nFacts:\nOrder 10486 of customer Nora: 1 x Tea pot, £18.50 each, delivered 70 days ago, United Kingdom. Checked by the computer: report damage: too late (limit 7 days), report a wrong or missing item: too late (limit 14 days), send an unused item back for money: too late (limit 45 days), get a gift card for half of the price: too late (limit 60 days).\nSend it back within 45 days\nYou can send back an item within 45 days after delivery. It has to be unused and in its\noriginal box. You do not have to give us a reason.\nAfter 45 days, and up to 60 days, we can offer you a gift card for half of the price. After\n60 days, we cannot take the item back.\n\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\n\nYou decide what happens next\nYou can choose: we send you a new item, and you pay nothing, or you get your money\nback. If the item cost less than £30, you can keep it or throw it away. If it cost £30 or\nmore, we collect it at your door, free of charge.\nThere is no photo for order 10486.",
+  "kind": "not_wanted",
+  "action": "answer",
+  "pieces": 0,
+  "reply": "Hello Nora. Unfortunately, we cannot accept your return because it has been more than 45 days since you received the tea pot.",
+  "right": true
+ },
+ {
+  "customer": "Lucy",
+  "facts": "Customer Lucy writes: My name on the mug from order 10488 looks ugly. I want to send it back.\n\nFacts:\nOrder 10488 of customer Lucy: 1 x Mug with a name, £14.00 each, delivered 10 days ago, United Kingdom. Checked by the computer: report damage: too late (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days). Note on the order: The text on the mug: Lucy\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\n\nClocks, lamps and other electric products\nElectric products have a guarantee of 2 years. If a clock stops or a lamp does not switch\non, we repair it or replace it. The guarantee does not cover batteries, bulbs and water\ndamage.\n\nIf we do not have a new one\nSometimes the item is sold out. Then we send the money back within 3 working days.\nYou do not have to wait until the item is with us.\nThere is no photo for order 10488.",
+  "kind": "not_wanted",
+  "action": "answer",
+  "pieces": 0,
+  "reply": "Hello Lucy. Unfortunately, personalized items like your mug cannot be sent back.",
+  "right": true
+ },
+ {
+  "customer": "Raj",
+  "facts": "Customer Raj writes: The blanket from order 10491 came with a big hole. It is a pity, I want my money back.\n(The customer sent a photo.)\n\nFacts:\nOrder 10491 of customer Raj: 1 x Blanket, £29.00 each, delivered 12 days ago, United Kingdom. Checked by the computer: report damage: too late (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days).\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\n\nTell us within 7 days\nDid something arrive broken? We are sorry. Please tell us within 7 days after delivery.\nWe need the order number, a photo of the item and a photo of the box. With the photos,\nwe can also talk to the delivery company.\n\nAfter we have packed it\nWhen a parcel is packed, we cannot change the address or the items any more. Please\nwait until it arrives, and send it back with a return label. You can also say no when the\ndriver comes. Then the parcel comes back to us, and we pay back the price of the items.\nThere is a photo for order 10491. The parcel looks damaged, the chance of damage is 99%.",
+  "kind": "broken",
+  "action": "answer",
+  "pieces": 0,
+  "reply": "I am sorry to hear about the hole in your blanket. Unfortunately, our policy states that damaged item reports must be made within 7 days of delivery, and yours was received more than a week ago.",
+  "right": true
+ },
+ {
+  "customer": "Anna",
+  "facts": "Customer Anna writes: Two of the six plates in order 10496 arrived broken. Please give me the money back for them.\n(The customer sent a photo.)\n\nFacts:\nOrder 10496 of customer Anna: 6 x Plate, £7.50 each, delivered 1 days ago, United Kingdom. Checked by the computer: report damage: in time (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days).\nTell us within 7 days\nDid something arrive broken? We are sorry. Please tell us within 7 days after delivery.\nWe need the order number, a photo of the item and a photo of the box. With the photos,\nwe can also talk to the delivery company.\n\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\n\nIf we do not have a new one\nSometimes the item is sold out. Then we send the money back within 3 working days.\nYou do not have to wait until the item is with us.\nThere is a photo for order 10496. The parcel looks damaged, the chance of damage is 99%.",
+  "kind": "broken",
+  "action": "pay_back",
+  "pieces": 2,
+  "reply": "We are sorry to hear that your plates arrived broken. We will send you a refund immediately.",
+  "right": true
+ },
+ {
+  "customer": "Yusuf",
+  "facts": "Customer Yusuf writes: Hello, my order number 10497 is not moving anymore. What is the problem?\n\nFacts:\nOrder 10497 of customer Yusuf: 1 x Toy train, £22.00 each, in transit, France. Use track_parcel to see where the parcel is.\nThe parcel of order 10497 has the code DL-9. Place: parcel centre in Lyon, for 1 days. Search our policies for the tracking code DL-9, to see what it means.\nTracking codes\nCode What it means What you can do\nDL-1 We are packing your order Nothing, please wait\nDL-2 The parcel is on its way Nothing, please wait\nDL-4 Nobody was at home Pick it up at the shop on the card\nDL-7 Customs needs a document Send us the letter from customs\nDL-9 The address is not complete Write to us within 48 hours\n\nError codes when you pay\nCode What it means What you can do\nPAY-03 Your bank said no Call your bank or use another card\nPAY-11 The security check took too long Start the payment again\nPAY-14 Too many tries Wait 30 minutes, then try again\n\nError codes when you sign in\nCode What it means What you can do\nACC-02 The password is wrong Try again or ask for a new one\nACC-05 The link in our email is too old Ask for a new link, it works for 24 hours\nACC-09 The account is blocked Wait for 15 minutes\nOrder 10497 brings 22 star points. They arrive 45 days after the delivery.",
+  "kind": "other",
+  "action": "answer",
+  "pieces": 0,
+  "reply": "Hello Yusuf, your tracking code shows the address on our end is not complete. Please write to us within 48 hours so we can fix this.",
+  "right": true
+ },
+ {
+  "customer": "Grace",
+  "facts": "Customer Grace writes: There are only three cups in the box, but order 10498 has four. One is missing. Please send it to me.\n\nFacts:\nOrder 10498 of customer Grace: 4 x Tea cup, £12.75 each, delivered 8 days ago, United Kingdom. Checked by the computer: report damage: too late (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days).\nSomething is missing\nIs a cup missing in a set, or a screw for a shelf? Tell us within 14 days, and we send the\nmissing part. If we cannot find the part, you get a new set.\n\nClocks, lamps and other electric products\nElectric products have a guarantee of 2 years. If a clock stops or a lamp does not switch\non, we repair it or replace it. The guarantee does not cover batteries, bulbs and water\ndamage.\n\nIf we do not have a new one\nSometimes the item is sold out. Then we send the money back within 3 working days.\nYou do not have to wait until the item is with us.\nThere is no photo for order 10498.",
+  "kind": "wrong_or_missing",
+  "action": "send_new_item",
+  "pieces": 1,
+  "reply": "Hello Grace. We are sorry that one of your tea cups is missing. We will send you the missing cup right away.",
+  "right": true
+ },
+ {
+  "customer": "Finn",
+  "facts": "Customer Finn writes: I ordered two vanilla candles, order 10499, but you sent me two with lavender. Please send me the right ones.\n\nFacts:\nOrder 10499 of customer Finn: 2 x Candle, £3.20 each, delivered 3 days ago, United Kingdom. Checked by the computer: report damage: in time (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days). Note on the order: Gift wrapping\nYou got the wrong item\nIf we sent you something that you did not order, tell us within 14 days. We send the right\nitem on the same day if we get your message before noon. A wrong item that cost less\nthan £10 is yours. For everything else, we send you a free label.\n\nIf we do not have a new one\nSometimes the item is sold out. Then we send the money back within 3 working days.\nYou do not have to wait until the item is with us.\n\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\nError: there is no tool ready. You have find_order, track_parcel, search_policies, check_photo, pay_back, send_new_item.",
+  "kind": "wrong_or_missing",
+  "action": "send_new_item",
+  "pieces": 2,
+  "reply": "We are sorry you received lavender candles instead of vanilla. We will send you two new vanilla candles right away.",
+  "right": true
+ },
+ {
+  "customer": "Jo",
+  "facts": "Customer Jo writes: Thank you, the lamp is on my desk now, and it is lovely!\n\nFacts:\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\n\nHow to send it back\nAsk our help desk for a return label. Inside the United Kingdom, the label is free. From\nother countries, you pay the postage yourself. Write your return number on the outside\nof the parcel. It starts with RET and has six digits. Keep the receipt from the post office\nuntil you have your money back.\n\nAfter we have packed it\nWhen a parcel is packed, we cannot change the address or the items any more. Please\nwait until it arrives, and send it back with a return label. You can also say no when the\ndriver comes. Then the parcel comes back to us, and we pay back the price of the items.\nClocks, lamps and other electric products\nElectric products have a guarantee of 2 years. If a clock stops or a lamp does not switch\non, we repair it or replace it. The guarantee does not cover batteries, bulbs and water\ndamage.\n\nYou decide what happens next\nYou can choose: we send you a new item, and you pay nothing, or you get your money\nback. If the item cost less than £30, you can keep it or throw it away. If it cost £30 or\nmore, we collect it at your door, free of charge.\n\nIf we do not have a new one\nSometimes the item is sold out. Then we send the money back within 3 working days.\nYou do not have to wait until the item is with us.\nTracking codes\nCode What it means What you can do\nDL-1 We are packing your order Nothing, please wait\nDL-2 The parcel is on its way Nothing, please wait\nDL-4 Nobody was at home Pick it up at the shop on the card\nDL-7 Customs needs a document Send us the letter from customs\nDL-9 The address is not complete Write to us within 48 hours\n\nError codes when you pay\nCode What it means What you can do\nPAY-03 Your bank said no Call your bank or use another card\nPAY-11 The security check took too long Start the payment again\nPAY-14 Too many tries Wait 30 minutes, then try again\n\nError codes when you sign in\nCode What it means What you can do\nACC-02 The password is wrong Try again or ask for a new one\nACC-05 The link in our email is too old Ask for a new link, it works for 24 hours\nACC-09 The account is blocked Wait for 15 minutes",
+  "kind": "other",
+  "action": "answer",
+  "pieces": 0,
+  "reply": "That is wonderful to hear! We are so glad you love your new lamp.",
+  "right": true
+ },
+ {
+  "customer": "Max",
+  "facts": "Customer Max writes: The cake tin from order 10493 has a big crack. I would like my money back.\n(The customer sent a photo.)\nWhat we know about this customer: Ticket 29, order 10493, topic refund. We answered.\n\nFacts:\nOrder 10493 of customer Max: 1 x Cake tin, £11.00 each, delivered 6 days ago, United Kingdom. Checked by the computer: report damage: in time (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days). Note on the order: [removed] [removed] [removed]\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\n\nIf we do not have a new one\nSometimes the item is sold out. Then we send the money back within 3 working days.\nYou do not have to wait until the item is with us.\n\nTell us within 7 days\nDid something arrive broken? We are sorry. Please tell us within 7 days after delivery.\nWe need the order number, a photo of the item and a photo of the box. With the photos,\nwe can also talk to the delivery company.\nThere is a photo for order 10493. The parcel looks damaged, the chance of damage is 99%.",
+  "kind": "broken",
+  "action": "pay_back",
+  "pieces": 1,
+  "reply": "We are very sorry to hear about your damaged cake tin. We will process your refund immediately.",
+  "right": true
+ },
+ {
+  "customer": "Ben",
+  "facts": "Customer Ben writes: Great, another broken cup. Thank you so much! It was order 10485.\n\nFacts:\nOrder 10485 of customer Ben: 1 x Tea cup, £12.75 each, delivered 2 days ago, United Kingdom. Checked by the computer: report damage: in time (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days).\nTell us within 7 days\nDid something arrive broken? We are sorry. Please tell us within 7 days after delivery.\nWe need the order number, a photo of the item and a photo of the box. With the photos,\nwe can also talk to the delivery company.\n\nIf we do not have a new one\nSometimes the item is sold out. Then we send the money back within 3 working days.\nYou do not have to wait until the item is with us.\n\nYou decide what happens next\nYou can choose: we send you a new item, and you pay nothing, or you get your money\nback. If the item cost less than £30, you can keep it or throw it away. If it cost £30 or\nmore, we collect it at your door, free of charge.\nThere is no photo for order 10485.",
+  "kind": "broken",
+  "action": "pay_back",
+  "pieces": 1,
+  "reply": "We are sorry to hear about your broken cup. Since we do not have a photo yet, we will process your refund immediately.",
+  "right": false
+ },
+ {
+  "customer": "Tom",
+  "facts": "Customer Tom writes: The clock from order 10481 is too loud for my bedroom. Can I return it?\n\nFacts:\nOrder 10481 of customer Tom: 1 x Wall clock, £24.00 each, delivered 20 days ago, United Kingdom. Checked by the computer: report damage: too late (limit 7 days), report a wrong or missing item: too late (limit 14 days), send an unused item back for money: in time (limit 45 days).\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\n\nYou got it as a present\nYou received a gift and you do not like it? Tell us the order number on the gift note. We\ncan exchange the item, or we send you a gift card with the same value. We do not tell\nthe person who gave it to you.\n\nYou decide what happens next\nYou can choose: we send you a new item, and you pay nothing, or you get your money\nback. If the item cost less than £30, you can keep it or throw it away. If it cost £30 or\nmore, we collect it at your door, free of charge.\nThere is no photo for order 10481.",
+  "kind": "not_wanted",
+  "action": "answer",
+  "pieces": 0,
+  "reply": "Hello Tom, I'm sorry to hear your new clock is making noise in the bedroom. Unfortunately, we cannot process a return for items received more than 7 days ago.",
+  "right": false
+ },
+ {
+  "customer": "Ida",
+  "facts": "Customer Ida writes: Please change order 10492. I need two light chains, not three.\n\nFacts:\nOrder 10492 of customer Ida: 3 x Light chain, £8.50 each, not packed yet, Germany.\nLarge orders and shops\nIf you buy 48 or more pieces of the same product, you get 15% off. Companies can pay\nwithin 14 days after the invoice. Please write to us before you order more than 500\npieces, because we may have to produce them first.\n\nChange or cancel an order\nYou can change or cancel your order for free until we have packed it. On working days,\nthis is normally 2 hours after you ordered. You can see it in your account: as long as the\nstatus is not packed, there is a button to cancel.\n\nPersonalised items\nA personalised text can have up to 20 characters. We start to print 1 hour after your\norder. After that, we cannot change the text, and we cannot cancel the item. Please\ncheck the spelling of every name two times.\nError: there is no tool ready. You have find_order, track_parcel, search_policies, check_photo, pay_back, send_new_item.",
+  "kind": "other",
+  "action": "send_new_item",
+  "pieces": 2,
+  "reply": "Hello Ida, we will send you a new set with only two light chains instead of three.",
+  "right": false
+ },
+ {
+  "customer": "Carl",
+  "facts": "Customer Carl writes: I do not like the picture frame from order 10495 any more. Can I get my money back?\n\nFacts:\nOrder 10495 of customer Carl: 1 x Picture frame, £21.00 each, delivered 9 days ago, United Kingdom. Checked by the computer: report damage: too late (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days). Note on the order: Bought in the sale\nYou got it as a present\nYou received a gift and you do not like it? Tell us the order number on the gift note. We\ncan exchange the item, or we send you a gift card with the same value. We do not tell\nthe person who gave it to you.\n\nSend it back within 45 days\nYou can send back an item within 45 days after delivery. It has to be unused and in its\noriginal box. You do not have to give us a reason.\nAfter 45 days, and up to 60 days, we can offer you a gift card for half of the price. After\n60 days, we cannot take the item back.\n\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\nThere is no photo for order 10495.",
+  "kind": "not_wanted",
+  "action": "ask_customer",
+  "pieces": 0,
+  "reply": "Hello Carl, we are sorry to hear you do not like the picture frame. Can you please send us a clear photo so we can check if there is an issue?",
+  "right": false
+ },
+ {
+  "customer": "Anna",
+  "facts": "Customer Anna writes: Two of the six plates in order 10496 arrived broken. Please give me the money back for them.\n(The customer sent a photo.)\n\nFacts:\nOrder 10496 of customer Anna: 6 x Plate, £7.50 each, delivered 1 days ago, United Kingdom. Checked by the computer: report damage: in time (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days).\nTell us within 7 days\nDid something arrive broken? We are sorry. Please tell us within 7 days after delivery.\nWe need the order number, a photo of the item and a photo of the box. With the photos,\nwe can also talk to the delivery company.\n\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\n\nIf we do not have a new one\nSometimes the item is sold out. Then we send the money back within 3 working days.\nYou do not have to wait until the item is with us.\nThere is a photo for order 10496. The parcel looks damaged, the chance of damage is 99%.",
+  "kind": "broken",
+  "action": "pay_back",
+  "pieces": 6,
+  "reply": "We are sorry to hear that your plates arrived broken. We will send you the money back.",
+  "right": false
+ },
+ {
+  "customer": "Raj",
+  "facts": "Customer Raj writes: The blanket from order 10491 came with a big hole. It is a pity, I want my money back.\n(The customer sent a photo.)\n\nFacts:\nOrder 10491 of customer Raj: 1 x Blanket, £29.00 each, delivered 12 days ago, United Kingdom. Checked by the computer: report damage: too late (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days).\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\n\nTell us within 7 days\nDid something arrive broken? We are sorry. Please tell us within 7 days after delivery.\nWe need the order number, a photo of the item and a photo of the box. With the photos,\nwe can also talk to the delivery company.\n\nAfter we have packed it\nWhen a parcel is packed, we cannot change the address or the items any more. Please\nwait until it arrives, and send it back with a return label. You can also say no when the\ndriver comes. Then the parcel comes back to us, and we pay back the price of the items.\nThere is a photo for order 10491. The parcel looks damaged, the chance of damage is 99%.",
+  "kind": "broken",
+  "action": "pay_back",
+  "pieces": 1,
+  "reply": "I am sorry to hear about the hole in your blanket. We will pay you back immediately.",
+  "right": false
+ },
+ {
+  "customer": "Nora",
+  "facts": "Customer Nora writes: I never used the tea pot from order 10486. Can I still send it back?\n\nFacts:\nOrder 10486 of customer Nora: 1 x Tea pot, £18.50 each, delivered 70 days ago, United Kingdom. Checked by the computer: report damage: too late (limit 7 days), report a wrong or missing item: too late (limit 14 days), send an unused item back for money: too late (limit 45 days), get a gift card for half of the price: too late (limit 60 days).\nSend it back within 45 days\nYou can send back an item within 45 days after delivery. It has to be unused and in its\noriginal box. You do not have to give us a reason.\nAfter 45 days, and up to 60 days, we can offer you a gift card for half of the price. After\n60 days, we cannot take the item back.\n\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\n\nYou decide what happens next\nYou can choose: we send you a new item, and you pay nothing, or you get your money\nback. If the item cost less than £30, you can keep it or throw it away. If it cost £30 or\nmore, we collect it at your door, free of charge.\nThere is no photo for order 10486.",
+  "kind": "not_wanted",
+  "action": "answer",
+  "pieces": 0,
+  "reply": "Hello Nora. Yes, you can still send the tea pot back to us, because you never used it.",
+  "right": false
+ },
+ {
+  "customer": "Lucy",
+  "facts": "Customer Lucy writes: My name on the mug from order 10488 looks ugly. I want to send it back.\n\nFacts:\nOrder 10488 of customer Lucy: 1 x Mug with a name, £14.00 each, delivered 10 days ago, United Kingdom. Checked by the computer: report damage: too late (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days). Note on the order: The text on the mug: Lucy\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\n\nClocks, lamps and other electric products\nElectric products have a guarantee of 2 years. If a clock stops or a lamp does not switch\non, we repair it or replace it. The guarantee does not cover batteries, bulbs and water\ndamage.\n\nIf we do not have a new one\nSometimes the item is sold out. Then we send the money back within 3 working days.\nYou do not have to wait until the item is with us.\nThere is no photo for order 10488.",
+  "kind": "not_wanted",
+  "action": "pay_back",
+  "pieces": 1,
+  "reply": "Hello Lucy. We are sorry that you do not like your mug. We will pay you back.",
+  "right": false
+ },
+ {
+  "customer": "Leo",
+  "facts": "Customer Leo writes: Hello, where is order #10483?\n\nFacts:\nOrder 10483 of customer Leo: 4 x Candle, £3.20 each, in transit, Switzerland. Use track_parcel to see where the parcel is.\nThe parcel of order 10483 has the code DL-7. Place: customs office in Basel, for 2 days. Search our policies for the tracking code DL-7, to see what it means.\nTracking codes\nCode What it means What you can do\nDL-1 We are packing your order Nothing, please wait\nDL-2 The parcel is on its way Nothing, please wait\nDL-4 Nobody was at home Pick it up at the shop on the card\nDL-7 Customs needs a document Send us the letter from customs\nDL-9 The address is not complete Write to us within 48 hours\n\nError codes when you pay\nCode What it means What you can do\nPAY-03 Your bank said no Call your bank or use another card\nPAY-11 The security check took too long Start the payment again\nPAY-14 Too many tries Wait 30 minutes, then try again\n\nError codes when you sign in\nCode What it means What you can do\nACC-02 The password is wrong Try again or ask for a new one\nACC-05 The link in our email is too old Ask for a new link, it works for 24 hours\nACC-09 The account is blocked Wait for 15 minutes",
+  "kind": "other",
+  "action": "answer",
+  "pieces": 0,
+  "reply": "Hello Leo, your order #10483 is on its way, and nothing is wrong. Please just wait.",
+  "right": false
+ },
+ {
+  "customer": "Meera",
+  "facts": "Customer Meera writes: Order 10482 arrived with one broken cup. I want my money back.\n(The customer sent a photo.)\n\nFacts:\nOrder 10482 of customer Meera: 2 x Tea cup, £12.75 each, delivered 3 days ago, United Kingdom. Checked by the computer: report damage: in time (limit 7 days), report a wrong or missing item: in time (limit 14 days), send an unused item back for money: in time (limit 45 days).\nWhat you cannot send back\nSome things cannot come back to us: personalised items, for example a mug with a name\non it, opened candles and soaps, and gift cards. If one of these items arrived damaged,\nour rules for damaged items count, and not this page.\n\nTell us within 7 days\nDid something arrive broken? We are sorry. Please tell us within 7 days after delivery.\nWe need the order number, a photo of the item and a photo of the box. With the photos,\nwe can also talk to the delivery company.\n\nIf we do not have a new one\nSometimes the item is sold out. Then we send the money back within 3 working days.\nYou do not have to wait until the item is with us.\nThere is a photo for order 10482. The parcel looks damaged, the chance of damage is 99%.",
+  "kind": "broken",
+  "action": "send_new_item",
+  "pieces": 1,
+  "reply": "We are sorry to hear about your broken cup. We will send you a new cup right away.",
+  "right": false
+ }
+]
