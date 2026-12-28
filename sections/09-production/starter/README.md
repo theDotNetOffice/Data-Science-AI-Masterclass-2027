@@ -58,6 +58,8 @@ Docker Desktop is optional. On Windows, it wants 8 GB of memory. Everything else
 - `watch.py --play`: ok in weeks 1 to 4, ALARM from week 5
 - `try_new_tickets.py`: 30%, 30% and 67%
 
+These are the numbers of the full models, like in the video. Are only the small ones in your folder? Then the last number of `try_new_tickets.py` is 63%, and from week 5 a few more tickets go to a person. The alarms are the same.
+
 ## Your tasks
 
 Every file starts before you change it, but the results are still wrong. Work in this order:
