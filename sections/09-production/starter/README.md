@@ -50,10 +50,10 @@ Docker Desktop is optional. On Windows, it wants 8 GB of memory. Everything else
 ## Expected output
 
 - `pack_models.py`: the full models have the same results as in PyTorch. The small ones have a quarter of the size
-- `exam.py`: readers together 82.5%, photos 89.5%, search in the first three places 91.1% with the small models and 95.6% with the full ones
+- `exam.py`: readers together 81.7%, photos 89.5%, search in the first three places 91.1% with the small models and 95.6% with the full ones
 - `find_best_sorter.py`: words and pairs win with 79.2% in the small exams and 68.3% in the real exam
 - `pipeline.py` with the spoiled file: 17.5%, and STOP
-- `pipeline.py`: 68.3% now
+- `pipeline.py`: 68.3% now, 65.8% before
 - `python -m pytest`: 16 passed (one of the fifteen tests runs two times)
 - `watch.py --play`: ok in weeks 1 to 4, ALARM from week 5
 - `try_new_tickets.py`: 30%, 30% and 67%

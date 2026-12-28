@@ -3,16 +3,16 @@
   "learned_from": "240 tickets, 600 parcel photos, our shop policies",
   "exam": {
     "full": {
-      "fast reader": 68.3,
-      "readers together": 82.5,
+      "fast reader": 65.8,
+      "readers together": 81.7,
       "search, first place": 86.7,
       "search, top three": 95.6,
       "photos": 89.5,
       "tricks found": 90.0
     },
     "small": {
-      "fast reader": 68.3,
-      "readers together": 82.5,
+      "fast reader": 65.8,
+      "readers together": 81.7,
       "search, first place": 84.4,
       "search, top three": 91.1,
       "photos": 89.5,
@@ -61,13 +61,12 @@
       "sha256": "3cb4e562d77bc02414a20f8ff09bc6b61dc77a13764e3f36a1761331762299b3"
     },
     "sorter.json": {
-      "megabytes": 0.2,
-      "sha256": "4f5b1746c834ebc7258b2c311b389fdeed6b6f3510037421576926bed8e3ac84"
+      "megabytes": 0.0,
+      "sha256": "7930f0f37512fc512d6c74036d6c3f4e8c9e689f72700ee25f799866fa1f2ec5"
     },
     "watchdog.json": {
       "megabytes": 0.0,
       "sha256": "437080d8efc426f23fde9b29d0d7058831021dba94457a22e5cb5fc57f8c3396"
     }
-  },
-  "sorter": "words and pairs, alpha 0.3, from tickets.csv"
+  }
 }
