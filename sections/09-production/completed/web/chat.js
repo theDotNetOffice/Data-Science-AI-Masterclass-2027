@@ -114,3 +114,9 @@ find("examples").append(...examples.map((example) => {
   return button;
 }));
 find("photo").onchange = () => { photoFile = null; };
+
+// When the chat grows, for example because a photo arrives, the newest message stays in view.
+new ResizeObserver(() => {
+  const bubbles = find("chat").children;
+  if (bubbles.length > 1) bubbles[bubbles.length - 1].scrollIntoView({ block: "nearest", behavior: "smooth" });
+}).observe(find("chat"));
